@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "fuente": "Inventario_dependencias_ESAP_sede_central.xlsx",
+    "hoja": "Inventario",
+    "generado": "2026-12-17T09:38:03",
+    "notas": {
+      "Alcance": "Inventario preliminar de unidades institucionales asociadas a la estructura de la ESAP.",
+      "Naturaleza del listado": "Organiza unidades por dependencia superior y tipo; no constituye certificación de la estructura orgánica vigente.",
+      "Advertencia de conteo": "Los registros incluyen unidades de distintos niveles jerárquicos. No deben interpretarse como igual número de dependencias oficiales.",
+      "Ubicación física": "No se asignan pisos ni bloques porque no se ha verificado una correspondencia completa con el mapa arquitectónico.",
+      "Validación pendiente": "Contrastar con organigrama vigente, actos administrativos de creación/modificación de grupos y directorio institucional."
+    }
+  },
+  "dependencias": [
+    {
+      "id": "direccion-nacional",
+      "nombre": "Dirección Nacional",
+      "padre": null,
+      "tipo": "Dirección",
+      "clasificacion": "Nivel directivo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 1
+    },
+    {
+      "id": "oficina-de-internacionalizacion",
+      "nombre": "Oficina de Internacionalización",
+      "padre": "direccion-nacional",
+      "tipo": "Oficina",
+      "clasificacion": "Asesora / apoyo",
+      "observacion": "Identificada en inventario institucional",
+      "nivel": 2
+    },
+    {
+      "id": "oficina-de-planeacion",
+      "nombre": "Oficina de Planeación",
+      "padre": "direccion-nacional",
+      "tipo": "Oficina",
+      "clasificacion": "Asesora / apoyo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "oficina-juridica",
+      "nombre": "Oficina Jurídica",
+      "padre": "direccion-nacional",
+      "tipo": "Oficina",
+      "clasificacion": "Asesora / apoyo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "oficina-de-tecnologias-de-la-informacion-y-las-comunicaciones-otic",
+      "nombre": "Oficina de Tecnologías de la Información y las Comunicaciones (OTIC)",
+      "padre": "direccion-nacional",
+      "tipo": "Oficina",
+      "clasificacion": "Asesora / apoyo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "oficina-de-control-interno",
+      "nombre": "Oficina de Control Interno",
+      "padre": "direccion-nacional",
+      "tipo": "Oficina",
+      "clasificacion": "Asesora / apoyo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "oficina-de-control-interno-disciplinario",
+      "nombre": "Oficina de Control Interno Disciplinario",
+      "padre": "direccion-nacional",
+      "tipo": "Oficina",
+      "clasificacion": "Asesora / apoyo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "escuela-de-alto-gobierno",
+      "nombre": "Escuela de Alto Gobierno",
+      "padre": "direccion-nacional",
+      "tipo": "Unidad institucional",
+      "clasificacion": "Unidad adscrita / especial",
+      "observacion": "Identificada en inventario institucional",
+      "nivel": 2
+    },
+    {
+      "id": "equipo-de-comunicaciones",
+      "nombre": "Equipo de Comunicaciones",
+      "padre": "direccion-nacional",
+      "tipo": "Equipo",
+      "clasificacion": "Equipo de apoyo",
+      "observacion": "Identificado en inventario institucional",
+      "nivel": 2
+    },
+    {
+      "id": "subdireccion-nacional-academica",
+      "nombre": "Subdirección Nacional Académica",
+      "padre": null,
+      "tipo": "Subdirección",
+      "clasificacion": "Nivel directivo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 1
+    },
+    {
+      "id": "decanatura-de-pregrados",
+      "nombre": "Decanatura de Pregrados",
+      "padre": "subdireccion-nacional-academica",
+      "tipo": "Decanatura",
+      "clasificacion": "Unidad académica",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "decanatura-de-posgrados",
+      "nombre": "Decanatura de Posgrados",
+      "padre": "subdireccion-nacional-academica",
+      "tipo": "Decanatura",
+      "clasificacion": "Unidad académica",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "grupo-de-evaluacion-academica",
+      "nombre": "Grupo de Evaluación Académica",
+      "padre": "subdireccion-nacional-academica",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Identificado en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "subdireccion-nacional-de-servicios-academicos",
+      "nombre": "Subdirección Nacional de Servicios Académicos",
+      "padre": null,
+      "tipo": "Subdirección",
+      "clasificacion": "Nivel directivo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 1
+    },
+    {
+      "id": "direccion-de-bienestar-universitario",
+      "nombre": "Dirección de Bienestar Universitario",
+      "padre": "subdireccion-nacional-de-servicios-academicos",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "direccion-de-registro-y-control",
+      "nombre": "Dirección de Registro y Control",
+      "padre": "subdireccion-nacional-de-servicios-academicos",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "direccion-de-entornos-y-servicios-virtuales",
+      "nombre": "Dirección de Entornos y Servicios Virtuales",
+      "padre": "subdireccion-nacional-de-servicios-academicos",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "grupo-de-gestion-profesoral",
+      "nombre": "Grupo de Gestión Profesoral",
+      "padre": "subdireccion-nacional-de-servicios-academicos",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Identificado en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "grupo-de-publicaciones",
+      "nombre": "Grupo de Publicaciones",
+      "padre": "subdireccion-nacional-de-servicios-academicos",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Identificado en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "grupo-de-bibliotecas-y-cdim",
+      "nombre": "Grupo de Bibliotecas y CDIM",
+      "padre": "subdireccion-nacional-de-servicios-academicos",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Identificado en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "grupo-de-administracion-documental-y-gestion-de-la-informacion",
+      "nombre": "Grupo de Administración Documental y Gestión de la Información",
+      "padre": "subdireccion-nacional-de-servicios-academicos",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Identificado en organigrama; Resolución SC-614 de 2021 citada previamente",
+      "nivel": 2
+    },
+    {
+      "id": "subdireccion-nacional-de-investigaciones",
+      "nombre": "Subdirección Nacional de Investigaciones",
+      "padre": null,
+      "tipo": "Subdirección",
+      "clasificacion": "Nivel directivo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 1
+    },
+    {
+      "id": "subdireccion-nacional-de-proyeccion-institucional",
+      "nombre": "Subdirección Nacional de Proyección Institucional",
+      "padre": null,
+      "tipo": "Subdirección",
+      "clasificacion": "Nivel directivo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 1
+    },
+    {
+      "id": "direccion-de-capacitacion",
+      "nombre": "Dirección de Capacitación",
+      "padre": "subdireccion-nacional-de-proyeccion-institucional",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "direccion-de-fortalecimiento-y-apoyo-a-la-gestion-estatal",
+      "nombre": "Dirección de Fortalecimiento y Apoyo a la Gestión Estatal",
+      "padre": "subdireccion-nacional-de-proyeccion-institucional",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "direccion-de-procesos-de-seleccion",
+      "nombre": "Dirección de Procesos de Selección",
+      "padre": "subdireccion-nacional-de-proyeccion-institucional",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "subdireccion-nacional-de-gestion-corporativa",
+      "nombre": "Subdirección Nacional de Gestión Corporativa",
+      "padre": null,
+      "tipo": "Subdirección",
+      "clasificacion": "Nivel directivo",
+      "observacion": "Identificada en organigrama",
+      "nivel": 1
+    },
+    {
+      "id": "direccion-de-atencion-al-ciudadano",
+      "nombre": "Dirección de Atención al Ciudadano",
+      "padre": "subdireccion-nacional-de-gestion-corporativa",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "direccion-de-talento-humano",
+      "nombre": "Dirección de Talento Humano",
+      "padre": "subdireccion-nacional-de-gestion-corporativa",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "direccion-financiera",
+      "nombre": "Dirección Financiera",
+      "padre": "subdireccion-nacional-de-gestion-corporativa",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "direccion-de-contratacion",
+      "nombre": "Dirección de Contratación",
+      "padre": "subdireccion-nacional-de-gestion-corporativa",
+      "tipo": "Dirección",
+      "clasificacion": "Dirección",
+      "observacion": "Identificada en organigrama",
+      "nivel": 2
+    },
+    {
+      "id": "grupo-de-almacen-e-inventarios",
+      "nombre": "Grupo de Almacén e Inventarios",
+      "padre": "subdireccion-nacional-de-gestion-corporativa",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Identificado en inventario institucional; validar acto vigente",
+      "nivel": 2
+    },
+    {
+      "id": "grupo-de-infraestructura-y-mantenimiento",
+      "nombre": "Grupo de Infraestructura y Mantenimiento",
+      "padre": "subdireccion-nacional-de-gestion-corporativa",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Identificado en inventario institucional; validar acto vigente",
+      "nivel": 2
+    },
+    {
+      "id": "grupo-de-administracion-de-personal-y-carrera-administrativa",
+      "nombre": "Grupo de Administración de Personal y Carrera Administrativa",
+      "padre": "direccion-de-talento-humano",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Resolución 047 de 2023 citada previamente",
+      "nivel": 3
+    },
+    {
+      "id": "grupo-de-bienestar-social-y-formacion",
+      "nombre": "Grupo de Bienestar Social y Formación",
+      "padre": "direccion-de-talento-humano",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Resolución 047 de 2023 citada previamente",
+      "nivel": 3
+    },
+    {
+      "id": "grupo-de-seguridad-y-salud-en-el-trabajo",
+      "nombre": "Grupo de Seguridad y Salud en el Trabajo",
+      "padre": "direccion-de-talento-humano",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Resolución 047 de 2023 citada previamente",
+      "nivel": 3
+    },
+    {
+      "id": "grupo-salarial-y-prestacional",
+      "nombre": "Grupo Salarial y Prestacional",
+      "padre": "direccion-de-talento-humano",
+      "tipo": "Grupo",
+      "clasificacion": "Grupo interno",
+      "observacion": "Resolución 047 de 2023 citada previamente",
+      "nivel": 3
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+/**
+ * Menú de conteos — hoja de estilos (Fase 32). Sin JS ni Shadow DOM, como
+ * pill.css y field.css. Llevado al Core desde el semáforo de pérdida de
+ * competencia de Liquidaciones_ESAP_v2 (Fase 3): lista estilo «ajustes» con
+ * la cantidad en una píldora del color del nivel, su descripción y «›».
+ *
+ * Qué es del Core: el aspecto del menú, de sus filas y del botón «‹ Volver».
+ * Qué es del consumidor: los niveles y sus textos, contar, abrir un nivel y
+ * volver (con el foco en la fila que se abrió). La historia «Menú de conteos»
+ * muestra un ejemplo funcionando.
+ *
+ * Requiere pill.css (la cantidad es un .ds-pill con data-status).
+ *
+ * Tokens opcionales por estilo (con respaldo si el estilo no los define):
+ *   --count-menu-bg, --count-menu-border, --count-menu-divider,
+ *   --count-menu-radius, --count-menu-shadow, --count-menu-hover
+ *
+ * Accesibilidad: cada fila es un <button>; su aria-label dice la cantidad, el
+ * nivel y la acción («7 vencidos: ver sus elementos»). Una fila sin elementos
+ * va con disabled. La flecha es decorativa (aria-hidden="true").
+ *
+ * Uso:
+ *   <ul class="ds-count-menu">
+ *     <li>
+ *       <button type="button" class="ds-count-row" aria-label="7 vencidos: ver sus elementos">
+ *         <span class="ds-pill" data-status="danger">7</span>
+ *         <span class="ds-count-text">Vencidos</span>
+ *         <svg class="ds-count-chevron" aria-hidden="true">…</svg>
+ *       </button>
+ *     </li>
+ *   </ul>
+ *   <button type="button" class="ds-back"><svg class="ds-count-chevron" aria-hidden="true">…</svg>Volver</button>
+ */
+.ds-count-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--count-menu-bg, var(--color-card, var(--color-surface, transparent)));
+  border: 1px solid var(--count-menu-border, var(--color-card-border, var(--color-border, currentColor)));
+  border-radius: var(--count-menu-radius, var(--radius-md, 8px));
+  box-shadow: var(--count-menu-shadow, none);
+  backdrop-filter: blur(var(--surface-blur, 0));
+  -webkit-backdrop-filter: blur(var(--surface-blur, 0));
+  overflow: hidden;
+}
+.ds-count-menu > li + li {
+  border-top: 1px solid var(--count-menu-divider, var(--color-card-border, var(--color-border, currentColor)));
+}
+
+/* Fila: cantidad | descripción | «›». Alto mínimo 56 px (objetivo táctil ≥ 44 px) */
+.ds-count-row {
+  display: grid;
+  grid-template-columns: 3rem 1fr auto;
+  align-items: center;
+  gap: var(--spacing-inline-md, 1rem);
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 3.5rem;
+  margin: 0;
+  padding: var(--space-2, .5rem) var(--spacing-stack-md, 1rem);
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-family: var(--font-family-base, inherit);
+  color: var(--color-text, inherit);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--motion-duration-fast, .15s) var(--motion-easing-standard, ease);
+}
+.ds-count-row:hover:not(:disabled) {
+  background: var(--count-menu-hover, var(--color-hover, var(--color-surface-alt, transparent)));
+}
+/* Contorno hacia adentro: el overflow del menú no lo recorta */
+.ds-count-row:focus-visible {
+  outline: 2px solid var(--color-focus, currentColor);
+  outline-offset: -2px;
+}
+.ds-count-row:disabled {
+  cursor: not-allowed;
+  color: var(--color-text-muted, inherit);
+}
+.ds-count-row:disabled .ds-pill { opacity: .6; }
+
+/* La cantidad: píldora centrada, cifras de ancho fijo */
+.ds-count-row .ds-pill {
+  justify-content: center;
+  min-width: 2.5rem;
+  padding: var(--space-1, .25rem) var(--space-2, .5rem);
+  font-size: var(--font-size-md, 1rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.ds-count-chevron {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  color: var(--color-text-muted, currentColor);
+}
+
+/* «‹ Volver»: píldora con borde; la misma flecha, girada */
+.ds-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1, .25rem);
+  box-sizing: border-box;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: 0 var(--space-3, .75rem) 0 var(--space-1, .25rem);
+  border: 1px solid var(--count-menu-border, var(--color-card-border, var(--color-border, currentColor)));
+  border-radius: var(--radius-full, 9999px);
+  background: var(--count-menu-bg, var(--color-card, var(--color-surface, transparent)));
+  box-shadow: var(--count-menu-shadow, none);
+  font: inherit;
+  font-family: var(--font-family-base, inherit);
+  font-size: var(--font-size-sm, .875rem);
+  color: var(--color-text, inherit);
+  cursor: pointer;
+  transition: background-color var(--motion-duration-fast, .15s) var(--motion-easing-standard, ease);
+}
+.ds-back .ds-count-chevron {
+  transform: rotate(180deg);
+  color: currentColor;
+}
+.ds-back:hover {
+  background: var(--count-menu-hover, var(--color-hover, var(--color-surface-alt, transparent)));
+}
+.ds-back:focus-visible {
+  outline: 2px solid var(--color-focus, currentColor);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-count-row, .ds-back { transition: none; }
+}

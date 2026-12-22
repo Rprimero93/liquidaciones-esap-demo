@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liquidaciones ESAP</title>
+<!-- Demo (Fase 15): datos en memoria (js/demo_api.js), sin API -->
+<meta name="liq-api" content="demo">
+<!-- Favicon ESAP (Kit_Marca_ESAP/kit/logos): SVG y PNG de 32 px como respaldo -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_32.png">
+<!-- Tokens base (siempre los 3) + estilo activo + tokens de componente -->
+<link rel="stylesheet" href="tokens/primitive.css">
+<link rel="stylesheet" href="tokens/semantic.css">
+<link rel="stylesheet" href="tokens/accessibility.css">
+<link id="style-link" rel="stylesheet" href="styles/minimalista-corporativo.css">
+<link rel="stylesheet" href="components/sidebar/sidebar.tokens.css">
+<link rel="stylesheet" href="components/button/button.tokens.css">
+<link rel="stylesheet" href="components/toast/toast.tokens.css">
+<link rel="stylesheet" href="components/dropdown/dropdown.tokens.css">
+<link rel="stylesheet" href="components/stepper/stepper.tokens.css">
+<link rel="stylesheet" href="components/datepicker/datepicker.tokens.css">
+<!-- Fase 10: diálogo, píldora y menú de conteos del Core (sin Shadow DOM; tokens mapeados en app.css) -->
+<link rel="stylesheet" href="components/dialog/dialog.css">
+<link rel="stylesheet" href="components/pill/pill.css">
+<link rel="stylesheet" href="components/count-menu/count-menu.css">
+<link rel="stylesheet" href="styles/app.css?v=20261222c">
+<script type="module" src="js/app.js?v=20261222"></script>
+</head>
+<body>
+<div class="app">
+  <ds-sidebar brand="Liquidaciones">
+    <a href="#/tablero" data-route="tablero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M12 20V4M20 20v-7"/></svg><span class="nav-label">Tablero</span></a>
+    <a href="#/consulta" data-route="consulta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span class="nav-label">Consulta</span></a>
+    <a href="#/ficha" data-route="ficha"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6a1 1 0 0 1 1 1v1h1a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h1V4a1 1 0 0 1 1-1z"/><path d="M9 12l2 2 4-4"/></svg><span class="nav-label">Ficha</span></a>
+    <a href="#/respaldo" data-route="respaldo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z"/><path d="M4 7v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span class="nav-label">Respaldo</span></a>
+  </ds-sidebar>
+  <main class="main">
+    <header class="page-head">
+      <div class="page-brand">
+        <!-- Símbolo ESAP, versión color (Kit_Marca_ESAP/kit/logos): fondo blanco permitido, mínimo 32 px; alto = antetítulo + título -->
+        <img class="brand-symbol" src="assets/esap_logo_simbolo_color.svg" alt="ESAP" width="73" height="67">
+        <!-- Título de la vista y, debajo, el tema de la app; ambos dentro del alto del dibujo del símbolo (el lector de pantalla lee los dos) -->
+        <h1><span id="page-title">Liquidaciones ESAP</span> <span class="eyebrow">Liquidación de contratos</span></h1>
+      </div>
+      <!-- Insignia de origen: enlaza a la vista Respaldo (exportar, importar, restablecer) -->
+      <a class="badge" id="data-source" href="#/respaldo" title="Origen de los datos — ir a Respaldo"></a>
+    </header>
+    <!-- En celular app.js mueve aquí la insignia de origen: debajo de la navbar y con el contenido
+         (en el título fijo quedaba tapada por la barra); en escritorio queda vacía y oculta -->
+    <div class="source-row" id="source-row"></div>
+    <section id="view" aria-live="polite"></section>
+  </main>
+</div>
+<!-- Pie de la demo publicada (Fase 15, D-03), al final de la página: app.js la muestra solo en modo demo (meta liq-api = demo) -->
+<footer class="demo-banner" id="demo-banner" hidden>Demo con datos inventados — no es un sitio oficial de la ESAP</footer>
+<div class="toast-stack" id="toast-stack"></div>
+</body>
+</html>

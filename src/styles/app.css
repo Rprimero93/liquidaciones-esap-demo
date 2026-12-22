@@ -1,0 +1,1162 @@
+/**
+ * Layout y piezas propias de la app. Solo consume tokens del sistema
+ * (nunca valores de color propios): cambiar de estilo = cambiar el <link>.
+ */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Tokens propios de la app: colores de estado (el estilo no los define).
+   Excepción del proyecto (opción B elegida por Ricardo, 2026-11-23): tonos vivos al estilo de
+   píldora de color — fondo claro saturado y texto saturado del mismo tono — con contraste AA
+   (>= 4,5:1) en lugar del 7:1 del sistema, solo para estas píldoras (estado y semáforo).
+   Verificado en validar_app.py. */
+:root {
+  --status-ok-text: #15803D;      --status-ok-bg: #DCFCE7;      /* 4,57:1 */
+  --status-warn-text: #C2410C;    --status-warn-bg: #FFEDD5;    /* 4,52:1 */
+  --status-danger-text: #B91C1C;  --status-danger-bg: #FEE2E2;  /* 5,30:1 */
+  --status-none-text: #4B5563;    --status-none-bg: #EEF0F3;    /* 6,62:1 — sin seguimiento / sin fecha */
+  /* Colores de los 4 estados del contrato (Fase 12, pedidos por Ricardo): píldoras de estado con
+     color pleno y gráfica Estados. Aparte de --status-*, que siguen en avisos, semáforo y errores.
+     Texto: oscuro sobre Cerrado (5,17:1) y En trámite (8,43:1), blanco sobre Sin seguimiento
+     (15,5:1); sobre Paralizado ningún texto llega a 4,5:1 → blanco en negrita (3,89:1),
+     excepción a AA aprobada por Ricardo (P5). */
+  --estado-cerrado: #00A88F;         --estado-cerrado-text: #242424;
+  --estado-paralizado: #EF3E32;      --estado-paralizado-text: #FFFFFF;
+  --estado-en-tramite: #F2B51D;      --estado-en-tramite-text: #242424;
+  --estado-sin-seguimiento: #242424; --estado-sin-seguimiento-text: #FFFFFF;
+  /* Fondo de hover: variante azul del cian claro de Cotizaciones_simple (#DDFCFF, hsl 184° 100 % 93 %)
+     con el tono del azul ESAP (206°) — opción pedida por Ricardo; reemplaza el azul 10 % ESAP
+     (#E6F0F7), que se veía opaco. Sobre él el texto va en --color-text (14,5:1); el acento (6,3:1)
+     no llega a 7:1. También es el fondo del enlace activo del menú. */
+  --color-hover: #DDF0FF;
+  /* Azul del logo ESAP (assets/esap_logo_simbolo_color.svg) para el botón principal, pedido por
+     Ricardo (Fase 5): blanco encima 6,0:1. Hover: el mismo tono 22 % más oscuro, blanco 8,5:1 */
+  --color-brand: #0665AE;
+  --color-brand-hover: #054F88;
+  /* Easing "entrada" (expo.out) de Motion_Graphics/nucleo/MOTION.md: barras, anillo y entradas del tablero */
+  --ease-entrada: cubic-bezier(.16, 1, .3, 1);
+  /* Navbar inferior del celular: píldora activa en el azul de hover con texto azul oscuro ESAP (8,2:1) */
+  --navbar-active-bg: var(--color-hover);
+  --navbar-active-text: #04477A;
+  --navbar-height: 60px;
+  --navbar-gap: 12px;
+  --navbar-motion: 300ms cubic-bezier(.2, .8, .2, 1);
+
+  /* Fondo de página, tarjetas y tablas tomados de Cotizaciones_simple (styles.css):
+     página gris claro y tarjetas blancas con borde, esquinas de 16 px y sombra con tinte verde azulado */
+  --app-bg: #F5F7FA;
+  --card-bg: #FFFFFF;
+  --card-border: #E0E4EA;
+  --card-shadow: 0 1px 4px rgba(0, 0, 0, .06), 0 1px 2px rgba(0, 0, 0, .04); /* Fase 4 (Core Fase 30 D6): neutra; antes rgba(3, 120, 124, .08) */
+  /* Encabezado de tabla en azul ESAP (Kit_Marca_ESAP): fondo azul oscuro, texto blanco (9,6:1)
+     y línea inferior en azul ESAP; el azul principal con texto blanco da 6,0:1 y no llega a 7:1 */
+  --table-head-bg: #04477A;            /* ESAP azulOscuro */
+  --table-head-line: #0665AE;          /* ESAP azul */
+  --table-head-text: #FFFFFF;
+  --table-zebra: rgba(221, 252, 255, .25);
+
+  /* Fase 10: tokens que leen los componentes del Core (copias sin editar), mapeados a los propios
+     de la app para conservar su aspecto. Estado: píldora, menú de conteos y avisos */
+  --color-status-ok-text: var(--status-ok-text);          --color-status-ok-bg: var(--status-ok-bg);
+  --color-status-warn-text: var(--status-warn-text);      --color-status-warn-bg: var(--status-warn-bg);
+  --color-status-danger-text: var(--status-danger-text);  --color-status-danger-bg: var(--status-danger-bg);
+  --color-status-none-text: var(--status-none-text);      --color-status-none-bg: var(--status-none-bg);
+  /* <ds-button variant>: principal en azul del logo y eliminar en rojo (antes, clases propias del botón) */
+  --button-primary-bg: var(--color-brand);
+  --button-primary-bg-hover: var(--color-brand-hover);
+  --button-primary-text: #fff;
+  --button-danger-text: var(--status-danger-text);
+  --button-danger-bg-hover: var(--status-danger-bg);
+  /* dsConfirm() y menú del semáforo: aspecto de tarjeta (antes, reglas propias de la app) */
+  --dialog-bg: var(--card-bg);
+  --dialog-border: var(--card-border);
+  --dialog-shadow: var(--card-shadow);
+  --count-menu-bg: var(--card-bg);
+  --count-menu-border: var(--card-border);
+  /* Píldora con el alto y el relleno de la píldora propia anterior */
+  --pill-padding-block: 0;
+  --pill-padding-inline: var(--space-3);
+}
+
+/* [hidden] debe ganarle al display de los componentes (:host { display: ... }) */
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--app-bg);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-base);
+}
+
+a { color: var(--color-accent); }
+
+/* Layout Sidebar | Main (lo decide quien monta la Sidebar, no el Core) */
+.app {
+  display: flex;
+  gap: var(--spacing-section-sm);
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: var(--grid-gutter);
+}
+/* El host de <ds-sidebar> es display:contents: la posición se aplica a su parte interna */
+.app ds-sidebar::part(sidebar) { position: sticky; top: var(--grid-gutter); }
+
+/* Íconos de los enlaces: `::slotted(a) svg` del Core no es un selector válido
+   (::slotted no admite descendientes), así que el tamaño se fija en el light DOM */
+ds-sidebar > a > svg {
+  width: var(--sidebar-link-icon-size);
+  height: var(--sidebar-link-icon-size);
+  flex-shrink: 0;
+}
+/* Encabezado del menú: [‹ contraer] [Liquidaciones, centrado] [× cerrar] */
+ds-sidebar::part(collapse-button) { order: -1; }
+ds-sidebar::part(brand) { flex: 1; text-align: center; }
+
+/* Enlaces en gris (la regla global de <a> pisaría el color del Core) y el activo
+   con el color de acento (el Core usa un token que este estilo no define) */
+ds-sidebar > a { color: var(--color-text-muted); }
+ds-sidebar > a:hover { color: var(--color-text); background: var(--color-hover); }
+/* Pasos de la ficha: hover azul claro y etiqueta en color de texto */
+.steps ds-step::part(header):hover { background: var(--color-hover); }
+.steps ds-step:hover::part(label) { color: var(--color-text); }
+/* Pasos completados: círculo relleno con el cian claro de Cotizaciones_simple (check y borde en acento,
+   6,8:1 > 3:1 de un ícono) — opción elegida por Ricardo frente al azul de hover */
+:root { --step-done-fill: #DDFCFF; }
+.steps ds-step[state="completed"]::part(circle) { background: var(--step-done-fill); }
+/* Conector entre pasos continuo, con nombres de una o dos líneas. En el Core el ::after empieza a
+   48 px fijos y el círculo se centra en su fila: con una línea no quedaba conector visible y con dos
+   quedaba un tramo suelto bajo el círculo. Aquí el círculo va arriba de su fila (el nombre se centra
+   con él en su primera línea) y el conector va del borde inferior de cada círculo al superior del
+   siguiente. Por fuera del componente: los estilos del documento ganan a los :host del Core. */
+.steps ds-step::part(header) { align-items: flex-start; }
+.steps ds-step::part(label) {
+  padding-top: calc((var(--stepper-circle-size) - 1lh) / 2);
+}
+.steps ds-step:not(:last-child)::after {
+  top: calc(var(--stepper-header-padding) + 1px + var(--stepper-circle-size) + 1px);
+  bottom: calc(-1 * (var(--stepper-header-padding) + 1px));
+}
+/* Activo: fondo azul de hover, texto oscuro en negrita (7:1 sobre el azul) e ícono en acento */
+ds-sidebar > a[aria-current="page"] {
+  color: var(--color-text);
+  background: var(--color-hover);
+  font-weight: var(--font-weight-bold);
+}
+ds-sidebar > a[aria-current="page"] > svg { color: var(--color-accent); }
+
+.main {
+  flex: 1;
+  min-width: 0;
+  max-width: var(--layout-standard);
+}
+
+.page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-inline-md);
+  /* el relleno inferior del título fijo descuenta del espacio original al contenido */
+  margin-bottom: calc(var(--spacing-group) - var(--space-3));
+  /* Título fijo arriba al hacer scroll (ajuste 2026-12-01). Sube sobre el relleno superior de .app
+     para quedar pegado al borde de la ventana sin franja por donde se vea el contenido; el fondo
+     es el de la página para tapar lo que pasa por debajo. z-index bajo la barra móvil (20) */
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  margin-top: calc(-1 * var(--grid-gutter));
+  /* 8 px más a cada lado (dentro del margen y del espacio con el menú) para tapar la sombra lateral de las tarjetas */
+  margin-inline: calc(-1 * var(--space-2));
+  padding: var(--grid-gutter) var(--space-2) var(--space-3);
+  background: var(--app-bg);
+}
+/* Pie de la demo publicada (Fase 15, D-03): nota discreta al final de la página, sin fondo ni posición
+   fija (ajuste 2026-12-22, pedido de Ricardo: sin protagonismo; antes, franja en el título fijo) */
+.demo-banner {
+  margin: 0;
+  padding: 0 var(--grid-gutter) var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+/* Solo en modo demo: en vistas cortas el pie queda abajo de la ventana, sin scroll de más */
+body:has(> .demo-banner:not([hidden])) {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+body:has(> .demo-banner:not([hidden])) > .app { flex: 1 0 auto; min-height: 0; }
+.demo-banner[hidden] { display: none; }
+/* Fila de la insignia de origen en celular (la llena app.js); vacía en escritorio */
+.source-row:empty { display: none; }
+/* Los controles de la vista que reciben foco no quedan tapados por el título fijo (WCAG 2.4.11).
+   Con scroll-margin y no con scroll-padding en html: este último también movía la página al enfocar
+   un día del calendario abierto hacia arriba, y el Datepicker se cierra al hacer scroll */
+#view :is(a, button, input, textarea, select, [tabindex]) {
+  scroll-margin-top: calc(var(--grid-gutter) + 67px + var(--space-3) + var(--space-2));
+}
+/* Símbolo ESAP a la izquierda del título: el SVG trae margen interno (el dibujo ocupa ~68 % del
+   alto), así que 48 px de archivo dejan el dibujo a la altura del título (mínimo de marca: 32 px).
+   Ancho proporcional (nunca deformar) y 12 px de separación, más que el área de protección (≈ 7,8 px) */
+/* Símbolo ESAP a la altura del bloque antetítulo + título (67 px): el dibujo ocupa ~68 % de su caja,
+   a 48 px se veía chico frente a las dos líneas (variante B, elegida por Ricardo). Separación 16 px (escala de 4 px),
+   mayor que el área de protección de la marca a este tamaño (diámetro de un círculo ≈ 10,9 px) */
+.page-brand { display: flex; align-items: center; gap: var(--space-4); min-width: 0; }
+.brand-symbol { height: 67px; width: auto; flex-shrink: 0; }
+.page-head h1 {
+  margin: 0;
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+}
+/* Título de la vista y, debajo, el tema de la app ("Liquidación de contratos"), en minúscula inicial
+   y azul oscuro ESAP (#04477A sobre la página #F5F7FA = 8,8:1). Los dos caben dentro del alto del
+   DIBUJO del símbolo (no de su caja de 67 px; el dibujo va de ~10,5 a ~56 px): el bloque baja 9 px y
+   mide 46 px, con el título arriba y el subtítulo abajo (space-between), así la tinta del título empieza
+   en el círculo superior y la del subtítulo termina con las letras E·S·A·P aunque el título cambie de
+   tamaño (medido por píxeles; validar_app.py lo comprueba en escritorio, celular y 360 px).
+   Fase 4: antes 8 px y 49 px; en minúscula la «q» del subtítulo baja la tinta 2 px y el peso 600 sube 1 px la del título. */
+.page-brand { align-items: flex-start; }
+.page-head h1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 46px;
+  margin-top: 9px;
+  min-width: 0;
+}
+.page-head h1 > span { display: block; line-height: 1; }
+/* En celular el título se ajusta al ancho para caber en una línea ("Ficha del contrato" no cabía
+   a 32 px en 390 ni a 28 px en 360); puntos suspensivos solo como último recurso */
+@media (max-width: 768px) {
+  #page-title { font-size: clamp(20px, 7vw, 2rem); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .page-head h1 .eyebrow { font-size: clamp(11px, 3.6vw, var(--font-size-sm)); white-space: nowrap; }
+}
+.page-head h1 .eyebrow {
+  font-family: var(--font-family-base, inherit);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--navbar-active-text);
+}
+
+.badge {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: var(--space-1) var(--space-3);
+}
+
+.muted { color: var(--color-text-muted); }
+
+/* Tarjetas */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--card-shadow);
+  padding: var(--spacing-stack-md);
+}
+/* El menú lateral con el mismo aspecto de tarjeta blanca */
+ds-sidebar::part(sidebar) {
+  background: var(--card-bg);
+  border-color: var(--card-border);
+  box-shadow: var(--card-shadow);
+}
+.card-title { margin: 0; font-size: var(--font-size-lg); font-weight: var(--font-weight-bold); }
+.empty { text-align: center; color: var(--color-text-muted); }
+
+/* KPI */
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--grid-gutter);
+  margin-bottom: var(--spacing-group);
+}
+.kpi { display: flex; flex-direction: column; gap: var(--space-1); }
+/* Cuerpo de la tarjeta: ocupa el alto bajo el título y centra su contenido en ambos ejes,
+   así todas las cifras quedan a la altura del centro del anillo de Avance general */
+.kpi-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  text-align: center;
+}
+.kpi-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+/* Ícono del título: mide 1em, así sigue la proporción del texto del título */
+.kpi-icon { width: 1em; height: 1em; flex-shrink: 0; }
+/* El título no se parte en dos líneas (el ícono quedaba centrado entre ambas) */
+.kpi-label { white-space: nowrap; }
+/* Título corto: si el título largo no cabe en la tarjeta (lo mide tablero.js con
+   ResizeObserver), se muestra la versión corta ("Vencida") en vez de "Competencia vencida" */
+.kpi-title-short { display: none; }
+.kpi-label.is-short .kpi-title-long {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); /* solo lector de pantalla */
+}
+.kpi-label.is-short .kpi-title-short { display: inline; }
+.kpi-value { font-size: var(--font-size-xl); font-weight: var(--font-weight-bold); line-height: 1.1; }
+.kpi-note { font-size: var(--font-size-sm); color: var(--color-text-muted); }
+/* Tarjeta Avance general: anillo de progreso con el valor al centro; la descripción va en un
+   mensaje flotante al pasar el cursor o al enfocar la tarjeta */
+.kpi-has-tip { position: relative; outline: none; }
+.kpi-has-tip:focus-visible { box-shadow: 0 0 0 2px var(--color-focus); }
+.ring { position: relative; width: 112px; height: 112px; align-self: center; }
+.ring svg { width: 100%; height: 100%; transform: rotate(-90deg); } /* el arco arranca arriba */
+.ring circle { fill: none; stroke-width: 10; }
+.ring-track { stroke: var(--color-surface-alt); }
+.ring-value {
+  stroke: var(--color-accent);
+  stroke-linecap: round;
+  stroke-dasharray: var(--c);
+  stroke-dashoffset: var(--c); /* vacío hasta que entra la animación */
+  transition: stroke-dashoffset 900ms var(--ease-entrada) var(--ring-delay, 0ms);
+}
+.ring.is-in .ring-value { stroke-dashoffset: calc(var(--c) * (1 - var(--p))); }
+.ring-label {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: var(--font-size-lg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ring-value { transition: none; }
+}
+.kpi-tip {
+  left: 50%;
+  bottom: calc(100% - var(--space-2));
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 240px;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--motion-duration-fast, .15s);
+}
+/* :focus (no solo :focus-visible) para que en el celular aparezca al tocar la tarjeta */
+.kpi-has-tip:hover .kpi-tip,
+.kpi-has-tip:focus .kpi-tip { opacity: 1; visibility: visible; }
+/* La tarjeta del extremo derecho alinea su mensaje al borde: centrado se salía de la pantalla */
+.kpi-row > .kpi:last-child .kpi-tip { left: auto; right: 0; transform: none; }
+
+/* Desde tableta, las 3 tarjetas en una fila (en 2 columnas una quedaba sola); Competencia vencida
+   un poco más ancha para que su título quepa completo (si no cabe, tablero.js pone el corto) */
+@media (min-width: 769px) {
+  .kpi-row { grid-template-columns: 1fr 1fr 1.1fr; }
+}
+/* Celular (pedido de Ricardo en la Fase 12): Contratos y Competencia vencida en paralelo en la
+   primera fila; Avance general debajo, a todo el ancho */
+@media (max-width: 768px) {
+  .kpi-row { grid-template-columns: 1fr 1fr; }
+  .kpi-row > .kpi[data-kpi="avance"] { grid-column: 1 / -1; order: 1; }
+}
+
+/* Gráfica Estados (Fase 12; referencia: referencias/fase12_grafica_estados_referencia.png):
+   barra con un tramo por estado, rótulos que alternan arriba y abajo y la leyenda debajo.
+   tablero.js (fitStatusTags) ubica los rótulos para que no se tapen. */
+.status-chart { margin-bottom: var(--spacing-group); }
+.status-chart-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--spacing-inline-md);
+}
+.status-chart-title { margin: 0; font: inherit; }
+.status-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--spacing-inline-md);
+  margin: var(--space-2) 0 0; /* debajo de la gráfica */
+  padding: 0;
+  list-style: none;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+.status-legend li { display: inline-flex; align-items: center; gap: var(--space-1); }
+.status-legend-count { color: var(--color-text); font-variant-numeric: tabular-nums; }
+.status-swatch { width: .75em; height: .75em; border-radius: 2px; }
+.status-swatch[data-status="cerrado"], .status-bar[data-status="cerrado"] { background: var(--estado-cerrado); }
+.status-swatch[data-status="paralizado"], .status-bar[data-status="paralizado"] { background: var(--estado-paralizado); }
+.status-swatch[data-status="en-tramite"], .status-bar[data-status="en-tramite"] { background: var(--estado-en-tramite); }
+.status-swatch[data-status="sin-seguimiento"], .status-bar[data-status="sin-seguimiento"] { background: var(--estado-sin-seguimiento); }
+/* Pista: alto fijo para la barra y una franja arriba y otra abajo para los rótulos */
+.status-track {
+  --bar-h: 28px;
+  --tag-h: 3.25rem;
+  position: relative;
+  height: calc(var(--bar-h) + 2 * var(--tag-h));
+  margin-top: var(--space-2);
+}
+.status-seg {
+  position: absolute;
+  top: var(--tag-h);
+  left: calc(var(--start) * 100%);
+  width: calc(var(--share) * 100%);
+  height: var(--bar-h);
+  padding-right: 3px; /* separación blanca entre tramos, como en la referencia */
+  box-sizing: border-box;
+  border-radius: 4px;
+}
+.status-seg:last-of-type { padding-right: 0; }
+.status-bar {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  transform: scaleX(0); /* barrido a la derecha al entrar (tablero.js, intro) */
+  transform-origin: left;
+  transition: transform 600ms var(--ease-entrada), filter var(--motion-duration-fast, .15s);
+  transition-delay: calc(var(--i) * 90ms), 0ms;
+}
+.status-chart.is-in .status-bar { transform: scaleX(1); }
+.status-seg:hover .status-bar { filter: brightness(.9); }
+.status-seg:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+/* Rótulo: marca vertical hacia el tramo, cifra y descripción */
+.status-tag {
+  position: absolute;
+  left: calc(var(--start) * 100%);
+  display: flex;
+  flex-direction: column;
+  padding-left: var(--space-2);
+  border-left: 1px solid var(--color-border);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.status-tag[data-pos="top"] { bottom: calc(var(--bar-h) + var(--tag-h) + 4px); }
+.status-tag[data-pos="bottom"] { top: calc(var(--bar-h) + var(--tag-h) + 4px); }
+.status-tag.is-end {
+  align-items: flex-end;
+  padding: 0 var(--space-2) 0 0;
+  border-left: 0;
+  border-right: 1px solid var(--color-border);
+}
+.status-tag .kpi-value { font-size: var(--font-size-lg); }
+.status-tag-note { font-size: var(--font-size-sm); color: var(--color-text-muted); }
+/* Rótulos en dos líneas: cifra, nombre y porcentaje uno bajo otro */
+.status-track.is-compact { --tag-h: 4.5rem; } /* franjas más altas para los rótulos de 3 líneas */
+.status-track.is-compact .status-tag-note,
+.status-track.is-stacked .status-tag-note { display: flex; flex-direction: column; }
+.status-track.is-compact .status-tag.is-end .status-tag-note { align-items: flex-end; }
+.status-track.is-compact .status-tag-sep,
+.status-track.is-stacked .status-tag-sep { display: none; }
+/* Sin espacio para alternar: barra arriba y rótulos en una cuadrícula de 2 columnas debajo */
+.status-track.is-stacked {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3) var(--spacing-inline-md);
+  height: auto;
+  padding-top: calc(var(--bar-h) + var(--space-3));
+}
+.status-track.is-stacked .status-seg { top: 0; }
+.status-track.is-stacked .status-tag { position: static; min-width: 0; white-space: normal; }
+.dash-static .status-bar { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .status-bar { transition: none; transform: none; }
+}
+
+/* Lista de contratos */
+.list { list-style: none; margin: 0; padding: 0; }
+.list li + li { border-top: 1px solid var(--card-border); }
+/* Cebra suave (Cotizaciones_simple) en la lista del semáforo; el hover de abajo la reemplaza.
+   La tabla de la Consulta va toda en blanco y separa las filas solo con la línea (pedido de Ricardo) */
+.list:not([data-list='contratos']) li:nth-child(even) > .list-link { background: var(--table-zebra); }
+.list li > .list-link { transition: background-color 120ms ease; }
+.list-link {
+  display: grid;
+  grid-template-columns: minmax(9rem, auto) 1fr auto;
+  gap: var(--spacing-inline-md);
+  align-items: baseline;
+  padding: var(--spacing-stack-sm) var(--spacing-stack-md);
+  color: inherit;
+  text-decoration: none;
+}
+.list li > .list-link:hover { background: var(--color-hover); } /* misma especificidad que la cebra: gana por ir después */
+.list-link:hover .list-sub, .list-link:hover .list-meta { color: var(--color-text); }
+.list-link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -2px; }
+.list-main { font-weight: var(--font-weight-medium); }
+.list-sub { color: var(--color-text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.list-end {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-inline-sm);
+  font-variant-numeric: tabular-nums;
+}
+.list-pct { min-width: 3.5rem; text-align: right; }
+.list-meta {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+/* Chip de estado */
+.chip {
+  font-size: var(--font-size-sm);
+  font-weight: 600; /* seminegrita: el texto saturado se lee mejor con más peso */
+  border-radius: var(--radius-full);
+  padding: 0 var(--space-3);
+  white-space: nowrap;
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+}
+.chip[data-status="cerrado"] { background: var(--estado-cerrado); color: var(--estado-cerrado-text); }
+.chip[data-status="paralizado"] { background: var(--estado-paralizado); color: var(--estado-paralizado-text); font-weight: 700; } /* más peso que las demás (600): compensa su 3,89:1 */
+.chip[data-status="en-tramite"] { background: var(--estado-en-tramite); color: var(--estado-en-tramite-text); }
+.chip[data-status="sin-seguimiento"] { background: var(--estado-sin-seguimiento); color: var(--estado-sin-seguimiento-text); }
+/* Píldoras de estado de igual ancho (el de la más larga, "Sin seguimiento") y texto centrado,
+   para que en la lista formen una columna pareja; en em para seguir el tamaño de la letra */
+.chip[data-status] {
+  display: inline-block;
+  width: 9.5em;
+  text-align: center;
+}
+
+/* Filtros de la consulta */
+.filters {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1fr;
+  gap: var(--grid-gutter);
+  /* Arriba y no abajo: un nombre de dependencia largo pasa a dos líneas (no se corta con «…»)
+     y las etiquetas de los tres campos siguen alineadas */
+  align-items: start;
+  margin-bottom: var(--spacing-stack-md);
+}
+.field { display: flex; flex-direction: column; gap: var(--space-1); min-width: 0; }
+/* Etiquetas y texto de ejemplo al estilo de Cotizaciones_simple (.campo__label): seminegrita y gris oscuro.
+   El placeholder de la referencia (#B0B8C4) da 2,0:1; se usa #6B7585 (4,66:1, AA), opción elegida por Ricardo */
+.field-label { font-size: var(--font-size-sm); color: var(--field-label-color); font-weight: 600; letter-spacing: 0.01em; }
+.field input::placeholder,
+.field textarea::placeholder { color: var(--field-placeholder); opacity: 1; }
+/* Campos al estilo de Cotizaciones_simple (.campo__input): borde 1,5 px, esquinas de 8 px,
+   borde de acento al pasar el cursor y halo de 3 px al enfocar. El fondo de hover sigue
+   siendo el azul claro ESAP (--color-hover, excepción del proyecto), no el cian de la referencia. */
+:root {
+  --field-border: 1.5px solid var(--color-border);
+  --field-radius: var(--radius-md);
+  --field-halo: 0 0 0 3px rgb(2 96 100 / 0.15); /* --color-accent (#026064) al 15 % */
+  --field-label-color: #363636;  /* 12,1:1 sobre blanco */
+  --field-placeholder: #6B7585;  /* 4,66:1 sobre blanco */
+}
+.field input {
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: var(--field-border);
+  border-radius: var(--field-radius);
+  padding: var(--spacing-inline-sm) var(--spacing-inline-md);
+  min-height: var(--target-size-comfort);
+  transition: border-color var(--motion-duration-fast, .15s), box-shadow var(--motion-duration-fast, .15s);
+}
+/* Desplegables y fechas con el mismo aspecto que la caja de texto: un solo borde,
+   fondo blanco, mismo relleno y altura (el disparador del Core trae fondo gris y borde propios) */
+.field ds-dropdown::part(trigger),
+.deps-field ds-dropdown::part(trigger),
+.field ds-datepicker::part(trigger) {
+  background: var(--color-bg);
+  border: var(--field-border);
+  border-radius: var(--field-radius);
+  padding: var(--spacing-inline-sm) var(--spacing-inline-md);
+  min-height: var(--target-size-comfort);
+  font-size: var(--font-size-md);
+}
+.field input:hover,
+.field ds-dropdown::part(trigger):hover,
+.deps-field ds-dropdown::part(trigger):hover,
+.field ds-datepicker::part(trigger):hover { border-color: var(--color-accent); }
+.field input:focus-visible,
+.field ds-dropdown::part(trigger):focus-visible,
+.deps-field ds-dropdown::part(trigger):focus-visible,
+.field ds-datepicker::part(trigger):focus-visible {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: var(--field-halo);
+}
+/* Íconos de trazo de 16 px (como la referencia), dibujados con máscara para tomar el color
+   del token: chevron en acento, calendario en gris. Reemplazan el "▾" y el emoji 📅 del Core. */
+.field ds-dropdown::part(chevron),
+.deps-field ds-dropdown::part(chevron),
+.field ds-datepicker::part(icon) {
+  font-size: 0;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  -webkit-mask: var(--field-icon) center / 16px no-repeat;
+  mask: var(--field-icon) center / 16px no-repeat;
+}
+.field ds-dropdown::part(chevron),
+.deps-field ds-dropdown::part(chevron) {
+  background-color: var(--color-accent);
+  --field-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+}
+.field ds-datepicker::part(icon) {
+  background-color: var(--color-text-muted);
+  --field-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E");
+}
+.result-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-inline-md);
+  margin-bottom: var(--spacing-stack-xs);
+}
+.result-bar p { margin: var(--spacing-stack-xs) 0; }
+.result-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-2); }
+
+/* Botones con intención (Fase 5): desde la Fase 10, <ds-button variant="primary|danger"> del Core,
+   con los tokens --button-* de :root (azul del logo; eliminar en rojo con hover rojo claro, 5,30:1) */
+
+/* Formulario de contrato (Fase 5): registrar y editar */
+.contract-form { display: flex; flex-direction: column; gap: var(--spacing-stack-md); }
+.contract-form .card-title { margin: 0; }
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-stack-md) var(--grid-gutter);
+  align-items: start;
+}
+.form-note { margin: 0; font-size: var(--font-size-sm); }
+.field-req { font-weight: var(--font-weight-regular, 400); color: var(--color-text-muted); }
+.field-hint { font-size: var(--font-size-sm); color: var(--color-text-muted); }
+.field-error { margin: 0; font-size: var(--font-size-sm); color: var(--status-danger-text); }
+/* Campo con error. Dropdown y fechas (Fase 11) se pintan desde aquí: las reglas ::part(trigger) de
+   arriba le ganan al borde de error del Core, y la copia del datepicker no pinta aria-invalid */
+.field input[aria-invalid="true"],
+.deps-field ds-dropdown[aria-invalid="true"]::part(trigger),
+.deps-field ds-dropdown[aria-invalid="true"]::part(trigger):hover,
+.deps-field ds-dropdown[aria-invalid="true"]::part(trigger):focus-visible,
+.field ds-datepicker[aria-invalid="true"]::part(trigger),
+.field ds-datepicker[aria-invalid="true"]::part(trigger):hover,
+.field ds-datepicker[aria-invalid="true"]::part(trigger):focus-visible { border-color: var(--status-danger-text); }
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  padding-top: var(--spacing-stack-sm);
+  border-top: 1px solid var(--color-border);
+}
+/* Acciones de la ficha: Editar datos y Eliminar contrato, al pie de la cabecera */
+.ficha-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--spacing-stack-md);
+  padding-top: var(--spacing-stack-sm);
+  border-top: 1px solid var(--color-border);
+}
+
+/* Datos de la ficha */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--spacing-stack-md);
+  margin: var(--spacing-group) 0 0;
+}
+.facts dt { font-size: var(--font-size-sm); color: var(--color-text-muted); }
+.facts dd { margin: 0; font-weight: var(--font-weight-medium); }
+
+/* Dependencias de la ficha: etiquetas con «×» y dropdown para agregar, a todo el ancho */
+.facts-wide { grid-column: 1 / -1; }
+.deps-field { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-1); }
+.dep-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.dep-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0 0 0 var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-alt);
+  font-size: var(--font-size-sm);
+}
+.dep-remove {
+  display: inline-grid;
+  place-items: center;
+  min-width: var(--target-size-min);
+  min-height: var(--target-size-min);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--color-text-muted);
+  font: inherit;
+  font-size: var(--font-size-md);
+  cursor: pointer;
+}
+.dep-remove:hover { background: var(--color-hover, var(--color-surface)); color: var(--color-text); }
+.dep-remove:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -2px; }
+.deps-field ds-dropdown { width: auto; flex: 0 1 22rem; min-width: 14rem; }
+
+/* Ficha */
+.ficha { display: flex; flex-direction: column; gap: var(--grid-gutter); }
+.ficha-title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-inline-md);
+}
+.ficha-title .muted { margin: var(--space-1) 0 0; }
+/* El avance va primero; si la tarjeta de estado no cabe a su lado (celular), baja entera debajo */
+.summary { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-inline-sm); }
+.summary-pct { color: var(--color-text-muted); white-space: nowrap; }
+/* Tarjeta interna del resumen de la ficha (Fase 6): «Estado» y «Pérdida de competencia», cada uno
+   con su píldora; las dos píldoras con la misma anchura para que formen una columna pareja */
+.status-card {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: var(--space-2) var(--spacing-inline-md);
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.status-card > div { display: contents; }
+.status-card dt { font-size: var(--font-size-sm); color: var(--color-text-muted); }
+.status-card dd { margin: 0; }
+/* Píldora de pérdida de competencia (.ds-pill del Core): ancho fijo, como la tarjeta de estado */
+[data-deadline-pill] { justify-content: center; width: 9.5em; }
+/* El ícono de la app es un carácter de texto, no un SVG: sin el alto de 1em que el Core le da al
+   SVG (con 1em el carácter bajaba respecto del texto de la píldora) */
+.ds-pill > span.ds-pill-icon { width: auto; height: auto; }
+.summary-pct strong { color: var(--color-text); font-size: var(--font-size-lg); font-weight: var(--font-weight-bold); }
+/* Escritorio (revisión visual, 2026-12-18): la cabecera es una cuadrícula de 2 columnas — a la
+   izquierda número, nombre y datos; a la derecha el avance (en la línea del número) y la tarjeta de
+   estado (desde la altura del nombre, al lado de «Dependencia»), sin dejar hueco bajo el nombre.
+   Se mide el ancho de la ficha, no el de la ventana: con el menú lateral abierto a 800 px la
+   cabecera mide ~500 px y las dos columnas no caben; por debajo de 700 px se apila como en celular */
+.ficha { container-type: inline-size; }
+@container (min-width: 700px) {
+  .ficha-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; column-gap: var(--spacing-inline-md); }
+  .ficha-title, .ficha-title > div:first-child, .ficha-title > .summary { display: contents; }
+  .ficha-head .card-title { grid-column: 1; grid-row: 1; }
+  .ficha-head .ficha-title .muted { grid-column: 1; grid-row: 2; align-self: start; }
+  .ficha-head .summary-pct { grid-column: 2; grid-row: 1; justify-self: end; }
+  .ficha-head .status-card { grid-column: 2; grid-row: 2 / 4; align-self: start; margin-top: var(--space-1); }
+  .ficha-head .facts { grid-column: 1; grid-row: 3; align-self: start; }
+  .ficha-head .ficha-actions { grid-column: 1 / -1; grid-row: 4; }
+}
+/* Fase 4: los títulos toman el peso del token (600), no el negrito del navegador (700) */
+.section-title { margin: 0 0 var(--spacing-stack-sm); font-size: var(--font-size-md); font-weight: var(--font-weight-bold); }
+.date-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--grid-gutter);
+}
+.ficha-cols {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: var(--grid-gutter);
+  align-items: start;
+}
+.hint { margin: 0 0 var(--spacing-stack-xs); font-size: var(--font-size-sm); }
+/* Todo paso se puede marcar: el Core pone cursor:default en los pendientes */
+.steps ds-step::part(header) { cursor: pointer; }
+.step-note { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-inline-sm); font-size: var(--font-size-sm); }
+
+/* Alertas */
+.checks { display: flex; flex-direction: column; gap: var(--spacing-stack-xs); }
+.check {
+  display: flex;
+  gap: var(--spacing-inline-sm);
+  align-items: flex-start;
+  min-height: var(--target-size-min);
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+}
+.check input { width: 1.125rem; height: 1.125rem; margin-top: 0.15rem; accent-color: var(--color-accent); flex-shrink: 0; }
+
+/* Bitácora */
+.log-form {
+  display: grid;
+  grid-template-columns: 200px 1fr auto;
+  gap: var(--grid-gutter);
+  align-items: end;
+  margin-bottom: var(--spacing-stack-md);
+}
+.field textarea {
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: var(--field-border);
+  border-radius: var(--field-radius);
+  padding: var(--spacing-inline-sm) var(--spacing-inline-md);
+  min-height: var(--target-size-comfort);
+  resize: vertical;
+}
+.field textarea:hover { border-color: var(--color-accent); }
+.field textarea:focus-visible { outline: none; border-color: var(--color-accent); box-shadow: var(--field-halo); }
+.log { list-style: none; margin: 0; padding: 0; }
+.log li {
+  display: grid;
+  grid-template-columns: 8rem 1fr auto;
+  gap: var(--spacing-inline-md);
+  padding: var(--spacing-stack-sm) 0;
+  border-top: 1px solid var(--color-border);
+}
+.log-date { font-size: var(--font-size-sm); color: var(--color-text-muted); font-variant-numeric: tabular-nums; }
+.log-text { margin: 0; }
+.log-origin { font-size: var(--font-size-sm); color: var(--color-text-muted); }
+.log li[data-origin="app"] .log-origin { color: var(--color-accent); font-weight: var(--font-weight-medium); }
+/* Botón "Ver más / Ver menos" bajo la bitácora */
+.log-more { display: flex; justify-content: center; padding-top: var(--spacing-stack-sm); border-top: 1px solid var(--color-border); }
+.log-more:has(> [hidden]) { display: none; }
+
+/* Tablero */
+.dash-cols {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: var(--grid-gutter);
+  align-items: start;
+}
+.dash-cols .card { position: relative; } /* ancla del tooltip */
+/* Pestañas del tablero: General y Por dirección (subrayado de acento en la elegida) */
+.dash-tabs { display: flex; gap: var(--space-1); margin-bottom: var(--grid-gutter); border-bottom: 1px solid var(--card-border); }
+.dash-tab {
+  font: inherit;
+  font-weight: var(--font-weight-medium);
+  min-height: var(--target-size-min);
+  padding: 0 var(--space-3);
+  border: 0;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  background: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+.dash-tab:hover { color: var(--color-text); background: var(--color-hover); }
+.dash-tab[aria-selected="true"] { color: var(--color-text); border-bottom-color: var(--color-accent); }
+.dash-tab:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -2px; border-radius: var(--radius-sm); }
+.detail-field { max-width: 26rem; margin-bottom: var(--space-2); }
+/* Por dirección en tres bloques sueltos: tarjeta con el selector, tarjetas de cifras y tarjeta de barras */
+.dep-detail { display: flex; flex-direction: column; gap: var(--grid-gutter); }
+.detail-head .detail-field { margin-bottom: 0; }
+.detail-bars { position: relative; } /* ancla del tooltip */
+/* Cifras de la dirección elegida, como las KPI de General: tres en fila en escritorio; en celular,
+   Dependencias y Contratos lado a lado y Avance promedio debajo, a todo el ancho */
+.detail-kpis {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--grid-gutter);
+}
+.detail-kpi[data-detail-kpi="avance"] { grid-column: 1 / -1; }
+@media (min-width: 769px) {
+  .detail-kpis { grid-template-columns: repeat(3, 1fr); }
+  .detail-kpi[data-detail-kpi="avance"] { grid-column: auto; }
+}
+.detail-kpi {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--card-shadow);
+  padding: var(--spacing-stack-md);
+}
+/* Texto solo para el lector de pantalla */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.detail-note { list-style: none; }
+.detail-empty { margin: var(--space-1) var(--space-2); }
+/* Semáforo en columna angosta: número + nivel arriba, contratista y días abajo (sin cortar texto) */
+.deadline-list .list-link { grid-template-columns: 1fr auto; }
+.deadline-list .list-sub { grid-column: 1 / -1; grid-row: 2; white-space: normal; }
+
+/* Barras horizontales: una serie, color de acento, extremo de dato redondeado */
+.bars { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-1); }
+.bar-row {
+  display: grid;
+  grid-template-columns: minmax(0, 16rem) 1fr 3.5rem;
+  gap: 0 var(--spacing-inline-sm);
+  align-items: start; /* barra y porcentaje a la altura de la primera línea del nombre */
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  outline: none;
+}
+.bar-row { cursor: pointer; }
+.bar-row:hover, .bar-row:focus-within { background: var(--color-hover); }
+.bar-link { color: var(--color-text); text-decoration: none; }
+.bar-row:hover .bar-link { text-decoration: underline; }
+.bar-row:hover .muted { color: var(--color-text); }
+.bar-link:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; border-radius: var(--radius-sm); }
+/* Nombre completo en dos líneas si no cabe (sin «…», como el filtro de la Consulta); la sangría por
+   nivel va dentro de la celda, así las barras de todos los niveles arrancan en la misma columna */
+.bar-label {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1);
+  min-width: 0;
+  padding-left: calc(var(--depth, 0) * 1.25rem);
+  font-size: var(--font-size-sm);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.bar-link { min-width: 0; padding-top: 2px; }
+.bar-name { min-width: 0; padding-top: 2px; }
+/* Filas que solo informan (sin contratos o asignados directo): sin enlace ni mano */
+.bar-row.is-static { cursor: default; }
+.bar-row.is-static:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+.bar-item.is-empty .bar-label, .bar-item.is-empty .bar-value { color: var(--color-text-muted); }
+/* Unidades de una unidad (Talento Humano): un trazo más fino que su dependencia */
+.bar-label { grid-column: 1; grid-row: 1 / span 2; }
+/* La pista se centra en la primera línea del nombre (misma fuente y mismo padding-top de 2px) */
+.bar-track {
+  --track-h: 12px;
+  grid-column: 2; grid-row: 1;
+  display: block;
+  height: var(--track-h);
+  font-size: var(--font-size-sm);
+  margin-top: calc(2px + (1lh - var(--track-h)) / 2);
+}
+.bar-item[data-depth="1"] .bar-track { --track-h: 8px; }
+.bar-value { grid-column: 3; grid-row: 1; padding-top: 2px; }
+/* Conteo de contratos debajo de la barra */
+.bar-count { grid-column: 2; grid-row: 2; font-size: var(--font-size-sm); }
+.bar {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--color-accent);
+  border-radius: 0 4px 4px 0;
+  transition: width 600ms var(--ease-entrada);
+  transition-delay: calc(var(--i) * var(--stagger, 90ms));
+}
+/* Cada lista anima solo sus propias barras: las de la card barren al cambiar de dirección */
+.bars.is-in > .bar-item > .bar-row .bar { width: calc(var(--w) * 100%); }
+.bar-value { font-size: var(--font-size-sm); text-align: right; font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) {
+  .bar { transition: none; }
+}
+
+/* Animación de entrada del Tablero: solo la primera vez que se pinta tras cargar la página
+   (tablero.js, intro). Tokens de Motion_Graphics/nucleo/MOTION.md: revelado 420 ms, easing
+   "entrada"; cada entrada combina opacidad con desplazamiento o escala. --d = retardo. */
+@keyframes intro-rise { from { opacity: 0; transform: translateY(16px) scale(.98); } }
+@keyframes intro-slide { from { opacity: 0; transform: translateX(-10px); } }
+@keyframes intro-fade-rise { from { opacity: 0; transform: translateY(6px); } }
+@keyframes intro-pop { from { opacity: 0; transform: scale(.85); } }
+.intro-rise { animation: intro-rise 420ms var(--ease-entrada) var(--d, 0ms) backwards; }
+.intro-slide { animation: intro-slide 420ms var(--ease-entrada) var(--d, 0ms) backwards; }
+.intro-fade-rise { animation: intro-fade-rise 420ms var(--ease-entrada) var(--d, 0ms) backwards; }
+.intro-pop { animation: intro-pop 420ms var(--ease-entrada) var(--d, 0ms) backwards; }
+.intro-wait { opacity: 0; } /* sección que espera aparecer en pantalla para entrar */
+/* Al volver al tablero, todo aparece ya armado */
+.dash-static [data-bars] > .bar-item > .bar-row .bar, .dash-static .ring-value { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .intro-rise, .intro-slide, .intro-fade-rise, .intro-pop { animation: none; }
+  .intro-wait { opacity: 1; }
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 5;
+  max-width: 280px;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-sm);
+  color: var(--color-bg);
+  background: var(--color-text);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  pointer-events: none;
+}
+
+/* Semáforo (Fase 10): menú de conteos y píldoras del Core (.ds-count-menu, .ds-pill[data-status]),
+   color + texto, nunca solo color. Aquí solo el layout propio de la lista de un nivel:
+   «‹ Volver» (.ds-back) y el nivel con su conteo, arriba de la lista */
+.deadline-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-inline-sm); margin-bottom: var(--spacing-stack-sm); }
+/* «Volver» con el alto que tenía en la app (el Core usa 44 px de objetivo táctil) */
+.deadline-head .ds-back { min-height: var(--target-size-min); }
+.deadline-count { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--spacing-inline-sm); font-size: var(--font-size-sm); }
+.deadline-list { box-shadow: none; padding: 0; max-height: 560px; overflow-y: auto; border-radius: var(--radius-md); }
+
+/* Tabla de la Consulta (estilo Cotizaciones_simple): encabezado cian con línea de acento,
+   títulos en mayúsculas pequeñas; las filas comparten la misma rejilla de columnas */
+.table-card { padding: 0; overflow: hidden; }
+.table-head,
+.table-card .list-link {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr) calc(9.5 * var(--font-size-sm)) 4rem;
+  gap: var(--spacing-inline-md);
+  align-items: center;
+  padding: var(--spacing-stack-sm) var(--spacing-stack-md);
+}
+.table-head {
+  background: var(--table-head-bg);
+  border-bottom: 2px solid var(--table-head-line);
+  color: var(--table-head-text);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.table-head .th-num, .table-card .list-pct { text-align: right; }
+.table-head .th-center, .table-card .cell-status { text-align: center; }
+
+/* Avisos: la pila la posiciona la app, no el Core */
+.toast-stack {
+  position: fixed;
+  right: var(--grid-gutter);
+  bottom: var(--grid-gutter);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-stack-xs);
+  z-index: 10;
+}
+
+/* Avisos con tipo (Fase 6, imagen de referencia de Ricardo): tarjeta blanca sin borde, sombra
+   suave, ícono en un cuadro blanco y brillo del color del tipo a la izquierda. El ícono toma el
+   texto del tono de estado; el brillo, su fondo claro (info: el azul del logo y el azul claro) */
+ds-toast {
+  --toast-bg: #fff;
+  --toast-border: transparent;
+  --toast-radius: var(--radius-lg);
+  --toast-shadow: 0 10px 28px rgb(15 23 42 / 0.10), 0 2px 6px rgb(15 23 42 / 0.06);
+  --toast-icon-bg: #fff;
+  --toast-icon-radius: var(--radius-md);
+  --toast-icon-shadow: 0 1px 3px rgb(15 23 42 / 0.10), 0 0 0 1px rgb(15 23 42 / 0.04);
+  --toast-message-color: var(--color-text-muted);
+  --toast-close-color: var(--color-text-muted);
+  --toast-close-hover: var(--color-surface-alt);
+  --toast-tone: var(--color-brand);
+}
+/* Brillo izquierdo (Fase 11): el de success, warning y error lo pone el Core con los tokens de estado
+   (su Fase 36). Solo info lleva el suyo, con el azul de marca; va en su variante y no en la regla de
+   arriba, porque ahí le ganaría al brillo del Core en los otros tres tipos */
+ds-toast[variant="info"] { --toast-glow: color-mix(in srgb, var(--color-brand) 20%, var(--color-hover)); }
+ds-toast[variant="success"] { --toast-tone: var(--status-ok-text); }
+ds-toast[variant="warning"] { --toast-tone: var(--status-warn-text); }
+ds-toast[variant="error"] { --toast-tone: var(--status-danger-text); }
+
+/* Insignia de origen como enlace a Respaldo */
+a.badge { text-decoration: none; }
+a.badge:hover { background: var(--color-hover, var(--color-surface-alt)); color: var(--color-text); }
+a.badge:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+/* Vista Respaldo */
+.backup-summary { margin-bottom: var(--spacing-group); }
+.backup-summary p { margin: var(--space-2) 0 0; }
+/* Tarjeta «Datos del navegador» (Fase 14): el botón separado del texto */
+.backup-summary ds-button { display: inline-block; margin-top: var(--space-3); }
+.backup-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--grid-gutter);
+}
+.backup-card { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); }
+.backup-card p { margin: 0; flex: 1; }
+.backup-card .backup-note { flex: 0; font-size: var(--font-size-sm); }
+
+/* Diálogo de confirmación: dsConfirm() del Core (.ds-dialog, tokens --dialog-* en :root).
+   Propio de la app: la comparación archivo / datos actuales de «Importar respaldo» */
+.confirm-compare {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-1) var(--space-3);
+  margin: var(--space-3) 0 0;
+}
+.confirm-compare dt { font-weight: var(--font-weight-bold); }
+.confirm-compare dd { margin: 0; }
+
+/* Móvil: la Sidebar pasa a barra horizontal (mismo corte que sidebar.core.js) */
+@media (max-width: 768px) {
+  .app { flex-direction: column; align-items: stretch; gap: var(--spacing-group); }
+  /* Navbar (referencia: video navbar.mp4 de Ricardo): barra blanca con solo íconos; la pestaña activa
+     se expande en una píldora azul con ícono y texto. Sin marca ni botones de contraer/cerrar: en
+     celular el menú siempre está visible (anula [hidden] y collapsed del Core).
+     Ajuste 2026-12-01: fija justo DEBAJO del título fijo (antes, abajo). La parte `sidebar` es una
+     franja a todo el ancho con el fondo de la página (tapa lo que pasa por debajo, también a los lados
+     de las esquinas redondeadas) y la parte `links` es la tarjeta blanca. --page-head-h lo mide app.js */
+  .app ds-sidebar::part(head),
+  .app ds-sidebar::part(reopen-button) { display: none; }
+  .app ds-sidebar::part(sidebar) {
+    display: flex;
+    position: fixed;
+    top: var(--page-head-h, 110px);
+    left: 0;
+    right: 0;
+    bottom: auto;
+    width: auto;
+    z-index: 20;
+    padding: 0 var(--grid-gutter) var(--navbar-gap);
+    background: var(--app-bg);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .app ds-sidebar::part(links) {
+    flex: 1; flex-wrap: nowrap; justify-content: space-around; gap: var(--space-1);
+    padding: var(--space-2);
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    box-shadow: 0 4px 14px rgb(15 23 42 / 0.10);
+  }
+  /* El contenido arranca debajo de la franja de la navbar */
+  /* La fila de la insignia de origen arranca debajo de la franja de la navbar (+ 2 px del borde de la
+     tarjeta) y el contenido sigue después; sin insignia (sin JS), el contenido toma ese margen */
+  .source-row {
+    display: flex;
+    margin-top: calc(var(--navbar-height) + var(--navbar-gap) + 2px);
+    margin-bottom: var(--space-3);
+  }
+  .source-row:empty { display: none; }
+  .source-row:empty + #view { margin-top: calc(var(--navbar-height) + var(--navbar-gap) + 2px); }
+  /* Con foco, los controles quedan por debajo del título y de la navbar (WCAG 2.4.11) */
+  #view :is(a, button, input, textarea, select, [tabindex]) {
+    scroll-margin-top: calc(var(--page-head-h, 110px) + var(--navbar-height) + var(--navbar-gap) + var(--space-2));
+  }
+  .app ds-sidebar > a {
+    flex-direction: row;
+    gap: 0;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-sm);
+    transition: background-color var(--navbar-motion), color var(--navbar-motion), gap var(--navbar-motion);
+  }
+  .app ds-sidebar > a .nav-label {
+    max-width: 0;
+    opacity: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    transition: max-width var(--navbar-motion), opacity var(--navbar-motion);
+  }
+  .app ds-sidebar > a[aria-current="page"] {
+    gap: var(--space-2);
+    background: var(--navbar-active-bg);
+    color: var(--navbar-active-text);
+  }
+  .app ds-sidebar > a[aria-current="page"] > svg { color: var(--navbar-active-text); }
+  .app ds-sidebar > a[aria-current="page"] .nav-label { max-width: 8em; opacity: 1; }
+  .list-link { grid-template-columns: 1fr auto; }
+  .list-sub { grid-column: 1 / -1; grid-row: 2; white-space: normal; }
+  /* Tabla de la Consulta en móvil: sin encabezado; número + estado + avance arriba, contratista abajo */
+  .table-head { display: none; }
+  .table-card .list-link { grid-template-columns: 1fr auto auto; }
+  .table-card .list-sub { grid-column: 1 / -1; grid-row: 2; }
+  .filters { grid-template-columns: 1fr; }
+  .ficha-cols { grid-template-columns: 1fr; }
+  .dash-cols { grid-template-columns: 1fr; }
+  .bar-row { grid-template-columns: 1fr 3.5rem; }
+  /* Celular: nombre arriba a lo ancho; debajo, barra y porcentaje; y el conteo bajo la barra */
+  .bar-label { grid-column: 1 / -1; grid-row: 1; white-space: normal; }
+  .bar-track { grid-column: 1; grid-row: 2; margin-left: calc(var(--depth, 0) * 1.25rem); } /* sangría por nivel también en la barra */
+  .bar-value { grid-column: 2; grid-row: 2; }
+  .bar-count { grid-column: 1; grid-row: 3; margin-left: calc(var(--depth, 0) * 1.25rem); }
+  .log-form { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .log li { grid-template-columns: 1fr auto; }
+  .log-text { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* Sin animación del navbar con movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  :root { --navbar-motion: 0s; }
+}
