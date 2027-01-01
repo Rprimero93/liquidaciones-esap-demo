@@ -1,0 +1,7932 @@
+{
+ "meta": {
+  "fuente": "base",
+  "generado": "2026-12-17T11:36:18",
+  "version_app": 2
+ },
+ "pasos": [
+  {
+   "id": 1,
+   "nombre": "Consecución de información"
+  },
+  {
+   "id": 2,
+   "nombre": "En Proyección por responsable del área"
+  },
+  {
+   "id": 3,
+   "nombre": "En revisión Abogado infraestructura"
+  },
+  {
+   "id": 4,
+   "nombre": "Radicado a contratos para revisión"
+  },
+  {
+   "id": 5,
+   "nombre": "Devuelto por contratación y en ajuste por responsable del área"
+  },
+  {
+   "id": 6,
+   "nombre": "Mesa de trabajo para subsanaciones"
+  },
+  {
+   "id": 7,
+   "nombre": "Radicado a contratos con subsanaciones"
+  },
+  {
+   "id": 8,
+   "nombre": "Aprobado por contratación"
+  },
+  {
+   "id": 9,
+   "nombre": "En proceso de firmas"
+  },
+  {
+   "id": 10,
+   "nombre": "Modificación de pólizas"
+  },
+  {
+   "id": 11,
+   "nombre": "Publicado en secop"
+  },
+  {
+   "id": 12,
+   "nombre": "Cierre"
+  }
+ ],
+ "alertas": [
+  {
+   "id": 1,
+   "nombre": "Proceso paralizado por falta de información"
+  },
+  {
+   "id": 2,
+   "nombre": "Solicitud temporal de supervisor para cargue de documentos secop"
+  },
+  {
+   "id": 3,
+   "nombre": "Solicitud de documentos al proveedor para acta de liquidación"
+  },
+  {
+   "id": 4,
+   "nombre": "Si no se cuenta con documentos para el caso de acta de cierre remitir oficio Con la trazabilidad"
+  }
+ ],
+ "avances": [
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-732-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": "Modificación de pólizas (No aplica)"
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1748-2016",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1775-2018",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1473-2019",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-326-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-343-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-698-2020",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-338-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-530-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": "Modificación de pólizas (No aplica)"
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1044-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1239-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1374-2021",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-105-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-283-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-300-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-349-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-391-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1081-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1235-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1272-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1301-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1543-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1627-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": "Modificación de pólizas (No aplica)"
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1932-2022",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-256-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-559-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": "Modificación de pólizas (No aplica)"
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-830-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1035-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1104-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1105-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1148-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1541-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1743-2023",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-310-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-388-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-568-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-629-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": "Modificación de pólizas (No aplica)"
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-812-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-915-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-916-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1255-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1329-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "paso",
+   "hecho": true,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 5,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 6,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 7,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 8,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 9,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 10,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 11,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 12,
+   "tipo": "paso",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 1,
+   "tipo": "alerta",
+   "hecho": true,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 2,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 3,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  },
+  {
+   "item": 4,
+   "tipo": "alerta",
+   "hecho": false,
+   "contrato": "BOG-1768-2024",
+   "etiqueta": ""
+  }
+ ],
+ "bitacora": [
+  {
+   "fecha": "2025-05-26",
+   "texto": "26/05/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-06-15",
+   "texto": "15/06/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-06-18",
+   "texto": "18/06/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-07-06",
+   "texto": "06/07/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-07-13",
+   "texto": "13/07/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-07-31",
+   "texto": "31/07/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-08-07",
+   "texto": "07/08/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-08-12",
+   "texto": "12/08/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-08-18",
+   "texto": "18/08/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-08-27",
+   "texto": "27/08/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-08-30",
+   "texto": "30/08/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-732-2016"
+  },
+  {
+   "fecha": "2025-04-23",
+   "texto": "23/04/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": "2025-04-24",
+   "texto": "24/04/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": "2025-05-06",
+   "texto": "06/05/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": "2025-05-24",
+   "texto": "24/05/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": "2025-06-13",
+   "texto": "13/06/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": "2025-07-02",
+   "texto": "02/07/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": "2025-07-11",
+   "texto": "11/07/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": "2025-07-20",
+   "texto": "20/07/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": "2025-07-26",
+   "texto": "26/07/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": null,
+   "texto": "Pendiente confirmar la fecha de la última comunicación con el contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-1748-2016"
+  },
+  {
+   "fecha": "2025-08-05",
+   "texto": "05/08/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1775-2018"
+  },
+  {
+   "fecha": "2025-08-09",
+   "texto": "09/08/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1775-2018"
+  },
+  {
+   "fecha": "2025-08-20",
+   "texto": "20/08/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1775-2018"
+  },
+  {
+   "fecha": "2025-09-02",
+   "texto": "02/09/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1775-2018"
+  },
+  {
+   "fecha": "2025-01-31",
+   "texto": "31/01/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2025-02-18",
+   "texto": "18/02/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2025-02-27",
+   "texto": "27/02/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2025-02-28",
+   "texto": "28/02/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2025-03-18",
+   "texto": "18/03/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2025-03-27",
+   "texto": "27/03/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2025-04-15",
+   "texto": "15/04/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2025-05-03",
+   "texto": "03/05/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2025-05-14",
+   "texto": "14/05/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2025-05-15",
+   "texto": "15/05/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-326-2020"
+  },
+  {
+   "fecha": "2024-09-08",
+   "texto": "08/09/2024 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-343-2020"
+  },
+  {
+   "fecha": "2024-09-13",
+   "texto": "13/09/2024 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-343-2020"
+  },
+  {
+   "fecha": "2024-09-30",
+   "texto": "30/09/2024 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-343-2020"
+  },
+  {
+   "fecha": "2024-10-14",
+   "texto": "14/10/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-343-2020"
+  },
+  {
+   "fecha": "2024-10-17",
+   "texto": "17/10/2024 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-343-2020"
+  },
+  {
+   "fecha": "2024-11-16",
+   "texto": "16/11/2024 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2024-11-23",
+   "texto": "23/11/2024 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2024-12-03",
+   "texto": "03/12/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2024-12-16",
+   "texto": "16/12/2024 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2024-12-23",
+   "texto": "23/12/2024 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2025-01-06",
+   "texto": "06/01/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2025-01-12",
+   "texto": "12/01/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2025-01-23",
+   "texto": "23/01/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2025-01-24",
+   "texto": "24/01/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2025-02-05",
+   "texto": "05/02/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2025-02-15",
+   "texto": "15/02/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2025-03-07",
+   "texto": "07/03/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2025-03-11",
+   "texto": "11/03/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-698-2020"
+  },
+  {
+   "fecha": "2025-06-29",
+   "texto": "29/06/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-338-2021"
+  },
+  {
+   "fecha": "2025-07-05",
+   "texto": "05/07/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-338-2021"
+  },
+  {
+   "fecha": "2025-07-16",
+   "texto": "16/07/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-338-2021"
+  },
+  {
+   "fecha": "2025-08-01",
+   "texto": "01/08/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-338-2021"
+  },
+  {
+   "fecha": "2025-08-08",
+   "texto": "08/08/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-338-2021"
+  },
+  {
+   "fecha": "2025-08-23",
+   "texto": "23/08/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-338-2021"
+  },
+  {
+   "fecha": "2025-09-04",
+   "texto": "04/09/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-338-2021"
+  },
+  {
+   "fecha": "2025-09-09",
+   "texto": "09/09/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-338-2021"
+  },
+  {
+   "fecha": "2025-09-24",
+   "texto": "24/09/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-338-2021"
+  },
+  {
+   "fecha": "2024-12-31",
+   "texto": "31/12/2024 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-530-2021"
+  },
+  {
+   "fecha": "2025-01-11",
+   "texto": "11/01/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-530-2021"
+  },
+  {
+   "fecha": "2025-01-27",
+   "texto": "27/01/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-530-2021"
+  },
+  {
+   "fecha": "2025-02-14",
+   "texto": "14/02/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-530-2021"
+  },
+  {
+   "fecha": "2025-02-26",
+   "texto": "26/02/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-530-2021"
+  },
+  {
+   "fecha": "2025-03-11",
+   "texto": "11/03/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-530-2021"
+  },
+  {
+   "fecha": "2024-12-16",
+   "texto": "16/12/2024 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-01-03",
+   "texto": "03/01/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-01-07",
+   "texto": "07/01/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-01-15",
+   "texto": "15/01/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-02-04",
+   "texto": "04/02/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-02-07",
+   "texto": "07/02/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-02-11",
+   "texto": "11/02/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-02-25",
+   "texto": "25/02/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-03-15",
+   "texto": "15/03/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-03-26",
+   "texto": "26/03/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-04-06",
+   "texto": "06/04/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1044-2021"
+  },
+  {
+   "fecha": "2025-07-24",
+   "texto": "24/07/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-08-13",
+   "texto": "13/08/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-08-29",
+   "texto": "29/08/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-09-04",
+   "texto": "04/09/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-09-07",
+   "texto": "07/09/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-09-24",
+   "texto": "24/09/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-09-25",
+   "texto": "25/09/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-10-10",
+   "texto": "10/10/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-10-24",
+   "texto": "24/10/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-11-02",
+   "texto": "02/11/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-11-20",
+   "texto": "20/11/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-12-08",
+   "texto": "08/12/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2025-12-28",
+   "texto": "28/12/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2026-01-17",
+   "texto": "17/01/2026 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2026-01-22",
+   "texto": "22/01/2026 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2026-01-31",
+   "texto": "31/01/2026 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1239-2021"
+  },
+  {
+   "fecha": "2024-08-26",
+   "texto": "26/08/2024 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1374-2021"
+  },
+  {
+   "fecha": "2024-09-12",
+   "texto": "12/09/2024 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1374-2021"
+  },
+  {
+   "fecha": "2024-09-13",
+   "texto": "13/09/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1374-2021"
+  },
+  {
+   "fecha": "2024-09-25",
+   "texto": "25/09/2024 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1374-2021"
+  },
+  {
+   "fecha": "2024-09-26",
+   "texto": "26/09/2024 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1374-2021"
+  },
+  {
+   "fecha": "2024-09-29",
+   "texto": "29/09/2024 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1374-2021"
+  },
+  {
+   "fecha": "2024-10-06",
+   "texto": "06/10/2024 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1374-2021"
+  },
+  {
+   "fecha": "2024-10-14",
+   "texto": "14/10/2024 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1374-2021"
+  },
+  {
+   "fecha": "2024-10-26",
+   "texto": "26/10/2024 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1374-2021"
+  },
+  {
+   "fecha": "2024-11-06",
+   "texto": "06/11/2024 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2024-11-07",
+   "texto": "07/11/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2024-11-23",
+   "texto": "23/11/2024 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2024-12-09",
+   "texto": "09/12/2024 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2024-12-14",
+   "texto": "14/12/2024 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-01-01",
+   "texto": "01/01/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-01-16",
+   "texto": "16/01/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-02-03",
+   "texto": "03/02/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-02-06",
+   "texto": "06/02/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-02-18",
+   "texto": "18/02/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-02-28",
+   "texto": "28/02/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-03-19",
+   "texto": "19/03/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-04-05",
+   "texto": "05/04/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-04-18",
+   "texto": "18/04/2025 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-105-2022"
+  },
+  {
+   "fecha": "2025-07-10",
+   "texto": "10/07/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-07-26",
+   "texto": "26/07/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-08-10",
+   "texto": "10/08/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-08-18",
+   "texto": "18/08/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-09-03",
+   "texto": "03/09/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-09-11",
+   "texto": "11/09/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-09-18",
+   "texto": "18/09/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-10-07",
+   "texto": "07/10/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-10-24",
+   "texto": "24/10/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-10-31",
+   "texto": "31/10/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-11-17",
+   "texto": "17/11/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-11-27",
+   "texto": "27/11/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-12-06",
+   "texto": "06/12/2025 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-283-2022"
+  },
+  {
+   "fecha": "2025-07-21",
+   "texto": "21/07/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-300-2022"
+  },
+  {
+   "fecha": "2025-07-24",
+   "texto": "24/07/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-300-2022"
+  },
+  {
+   "fecha": "2024-09-08",
+   "texto": "08/09/2024 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-349-2022"
+  },
+  {
+   "fecha": "2024-09-14",
+   "texto": "14/09/2024 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-349-2022"
+  },
+  {
+   "fecha": "2024-09-21",
+   "texto": "21/09/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-349-2022"
+  },
+  {
+   "fecha": "2024-10-11",
+   "texto": "11/10/2024 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-349-2022"
+  },
+  {
+   "fecha": "2024-10-20",
+   "texto": "20/10/2024 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-349-2022"
+  },
+  {
+   "fecha": "2024-11-07",
+   "texto": "07/11/2024 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-349-2022"
+  },
+  {
+   "fecha": "2024-11-09",
+   "texto": "09/11/2024 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-349-2022"
+  },
+  {
+   "fecha": "2024-11-27",
+   "texto": "27/11/2024 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-349-2022"
+  },
+  {
+   "fecha": "2024-11-30",
+   "texto": "30/11/2024 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-349-2022"
+  },
+  {
+   "fecha": "2024-09-06",
+   "texto": "06/09/2024 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-09-09",
+   "texto": "09/09/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-09-25",
+   "texto": "25/09/2024 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-10-01",
+   "texto": "01/10/2024 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-10-02",
+   "texto": "02/10/2024 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-10-15",
+   "texto": "15/10/2024 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-10-29",
+   "texto": "29/10/2024 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-11-01",
+   "texto": "01/11/2024 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-11-09",
+   "texto": "09/11/2024 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-11-17",
+   "texto": "17/11/2024 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-11-27",
+   "texto": "27/11/2024 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-12-08",
+   "texto": "08/12/2024 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2024-12-27",
+   "texto": "27/12/2024 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": null,
+   "texto": "Se espera respuesta del supervisor sobre los soportes de pago.",
+   "origen": "observacion",
+   "contrato": "BOG-391-2022"
+  },
+  {
+   "fecha": "2025-04-23",
+   "texto": "23/04/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1081-2022"
+  },
+  {
+   "fecha": "2025-05-02",
+   "texto": "02/05/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1081-2022"
+  },
+  {
+   "fecha": "2025-05-11",
+   "texto": "11/05/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1081-2022"
+  },
+  {
+   "fecha": "2025-05-26",
+   "texto": "26/05/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1081-2022"
+  },
+  {
+   "fecha": "2025-06-06",
+   "texto": "06/06/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1081-2022"
+  },
+  {
+   "fecha": "2025-06-12",
+   "texto": "12/06/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1081-2022"
+  },
+  {
+   "fecha": "2025-06-19",
+   "texto": "19/06/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1081-2022"
+  },
+  {
+   "fecha": "2024-11-12",
+   "texto": "12/11/2024 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2024-11-27",
+   "texto": "27/11/2024 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2024-12-14",
+   "texto": "14/12/2024 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2024-12-24",
+   "texto": "24/12/2024 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2024-12-30",
+   "texto": "30/12/2024 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-01-14",
+   "texto": "14/01/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-02-03",
+   "texto": "03/02/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-02-13",
+   "texto": "13/02/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-03-03",
+   "texto": "03/03/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-03-11",
+   "texto": "11/03/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-03-23",
+   "texto": "23/03/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-04-06",
+   "texto": "06/04/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-04-23",
+   "texto": "23/04/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-05-13",
+   "texto": "13/05/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-05-31",
+   "texto": "31/05/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-06-01",
+   "texto": "01/06/2025 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": null,
+   "texto": "Pendiente confirmar la fecha de la última comunicación con el contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-1235-2022"
+  },
+  {
+   "fecha": "2025-02-24",
+   "texto": "24/02/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1272-2022"
+  },
+  {
+   "fecha": "2025-03-07",
+   "texto": "07/03/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1272-2022"
+  },
+  {
+   "fecha": "2025-03-21",
+   "texto": "21/03/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1272-2022"
+  },
+  {
+   "fecha": "2025-03-28",
+   "texto": "28/03/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1272-2022"
+  },
+  {
+   "fecha": "2025-04-17",
+   "texto": "17/04/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1272-2022"
+  },
+  {
+   "fecha": "2025-04-20",
+   "texto": "20/04/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1272-2022"
+  },
+  {
+   "fecha": "2025-04-25",
+   "texto": "25/04/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1272-2022"
+  },
+  {
+   "fecha": "2025-04-29",
+   "texto": "29/04/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1272-2022"
+  },
+  {
+   "fecha": "2024-10-11",
+   "texto": "11/10/2024 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2024-10-25",
+   "texto": "25/10/2024 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2024-11-11",
+   "texto": "11/11/2024 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2024-11-26",
+   "texto": "26/11/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2024-12-03",
+   "texto": "03/12/2024 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2024-12-22",
+   "texto": "22/12/2024 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2025-01-03",
+   "texto": "03/01/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2025-01-07",
+   "texto": "07/01/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2025-01-27",
+   "texto": "27/01/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2025-02-03",
+   "texto": "03/02/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1543-2022"
+  },
+  {
+   "fecha": "2025-02-12",
+   "texto": "12/02/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": "2025-02-28",
+   "texto": "28/02/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": "2025-03-14",
+   "texto": "14/03/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": "2025-03-24",
+   "texto": "24/03/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": "2025-04-11",
+   "texto": "11/04/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": "2025-04-22",
+   "texto": "22/04/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": "2025-05-02",
+   "texto": "02/05/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": "2025-05-11",
+   "texto": "11/05/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": "2025-05-18",
+   "texto": "18/05/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": null,
+   "texto": "Pendiente confirmar la fecha de la última comunicación con el contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-1627-2022"
+  },
+  {
+   "fecha": "2024-10-22",
+   "texto": "22/10/2024 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1932-2022"
+  },
+  {
+   "fecha": "2024-11-09",
+   "texto": "09/11/2024 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1932-2022"
+  },
+  {
+   "fecha": "2024-11-23",
+   "texto": "23/11/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1932-2022"
+  },
+  {
+   "fecha": "2024-11-25",
+   "texto": "25/11/2024 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1932-2022"
+  },
+  {
+   "fecha": "2024-12-09",
+   "texto": "09/12/2024 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1932-2022"
+  },
+  {
+   "fecha": "2025-03-26",
+   "texto": "26/03/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-256-2023"
+  },
+  {
+   "fecha": "2025-04-06",
+   "texto": "06/04/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-256-2023"
+  },
+  {
+   "fecha": "2025-04-07",
+   "texto": "07/04/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-256-2023"
+  },
+  {
+   "fecha": "2024-11-07",
+   "texto": "07/11/2024 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2024-11-13",
+   "texto": "13/11/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2024-11-18",
+   "texto": "18/11/2024 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2024-11-22",
+   "texto": "22/11/2024 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2024-12-11",
+   "texto": "11/12/2024 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2024-12-18",
+   "texto": "18/12/2024 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2024-12-24",
+   "texto": "24/12/2024 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2024-12-27",
+   "texto": "27/12/2024 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2025-01-14",
+   "texto": "14/01/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2025-01-22",
+   "texto": "22/01/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2025-02-01",
+   "texto": "01/02/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2025-02-06",
+   "texto": "06/02/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2025-02-19",
+   "texto": "19/02/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2025-03-01",
+   "texto": "01/03/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2025-03-15",
+   "texto": "15/03/2025 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": null,
+   "texto": "Se espera respuesta del supervisor sobre los soportes de pago.",
+   "origen": "observacion",
+   "contrato": "BOG-559-2023"
+  },
+  {
+   "fecha": "2025-01-08",
+   "texto": "08/01/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-830-2023"
+  },
+  {
+   "fecha": "2025-01-20",
+   "texto": "20/01/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-830-2023"
+  },
+  {
+   "fecha": "2025-01-22",
+   "texto": "22/01/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-830-2023"
+  },
+  {
+   "fecha": "2025-02-02",
+   "texto": "02/02/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-830-2023"
+  },
+  {
+   "fecha": "2025-02-20",
+   "texto": "20/02/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-830-2023"
+  },
+  {
+   "fecha": "2025-03-09",
+   "texto": "09/03/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-830-2023"
+  },
+  {
+   "fecha": "2025-04-11",
+   "texto": "11/04/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-04-18",
+   "texto": "18/04/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-04-20",
+   "texto": "20/04/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-05-07",
+   "texto": "07/05/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-05-20",
+   "texto": "20/05/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-05-25",
+   "texto": "25/05/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-05-31",
+   "texto": "31/05/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-06-14",
+   "texto": "14/06/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-06-28",
+   "texto": "28/06/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-07-01",
+   "texto": "01/07/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-07-13",
+   "texto": "13/07/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-07-22",
+   "texto": "22/07/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-08-09",
+   "texto": "09/08/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-08-12",
+   "texto": "12/08/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-08-18",
+   "texto": "18/08/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-08-24",
+   "texto": "24/08/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2025-09-03",
+   "texto": "03/09/2025 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1035-2023"
+  },
+  {
+   "fecha": "2024-08-13",
+   "texto": "13/08/2024 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2024-09-01",
+   "texto": "01/09/2024 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2024-09-21",
+   "texto": "21/09/2024 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2024-09-30",
+   "texto": "30/09/2024 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2024-10-06",
+   "texto": "06/10/2024 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2024-10-21",
+   "texto": "21/10/2024 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2024-11-07",
+   "texto": "07/11/2024 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2024-11-16",
+   "texto": "16/11/2024 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2024-11-17",
+   "texto": "17/11/2024 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2024-11-20",
+   "texto": "20/11/2024 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1104-2023"
+  },
+  {
+   "fecha": "2025-01-14",
+   "texto": "14/01/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1148-2023"
+  },
+  {
+   "fecha": null,
+   "texto": "Pendiente confirmar la fecha de la última comunicación con el contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-1148-2023"
+  },
+  {
+   "fecha": "2025-07-02",
+   "texto": "02/07/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-07-14",
+   "texto": "14/07/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-07-16",
+   "texto": "16/07/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-07-30",
+   "texto": "30/07/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-08-16",
+   "texto": "16/08/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-09-05",
+   "texto": "05/09/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-09-06",
+   "texto": "06/09/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-09-26",
+   "texto": "26/09/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-10-03",
+   "texto": "03/10/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-10-10",
+   "texto": "10/10/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-10-15",
+   "texto": "15/10/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-11-01",
+   "texto": "01/11/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2025-11-13",
+   "texto": "13/11/2025 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1541-2023"
+  },
+  {
+   "fecha": "2024-12-23",
+   "texto": "23/12/2024 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1743-2023"
+  },
+  {
+   "fecha": "2025-01-05",
+   "texto": "05/01/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1743-2023"
+  },
+  {
+   "fecha": "2025-01-24",
+   "texto": "24/01/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1743-2023"
+  },
+  {
+   "fecha": "2025-01-25",
+   "texto": "25/01/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1743-2023"
+  },
+  {
+   "fecha": "2025-01-30",
+   "texto": "30/01/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1743-2023"
+  },
+  {
+   "fecha": "2025-01-19",
+   "texto": "19/01/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-01-30",
+   "texto": "30/01/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-02-17",
+   "texto": "17/02/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-02-25",
+   "texto": "25/02/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-03-08",
+   "texto": "08/03/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-03-27",
+   "texto": "27/03/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-04-03",
+   "texto": "03/04/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-04-18",
+   "texto": "18/04/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-05-05",
+   "texto": "05/05/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-05-24",
+   "texto": "24/05/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-310-2024"
+  },
+  {
+   "fecha": "2025-02-22",
+   "texto": "22/02/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-03-04",
+   "texto": "04/03/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-03-06",
+   "texto": "06/03/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-03-09",
+   "texto": "09/03/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-03-13",
+   "texto": "13/03/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-03-27",
+   "texto": "27/03/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-03-30",
+   "texto": "30/03/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-04-03",
+   "texto": "03/04/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-04-11",
+   "texto": "11/04/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-04-14",
+   "texto": "14/04/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-05-02",
+   "texto": "02/05/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-05-22",
+   "texto": "22/05/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-05-26",
+   "texto": "26/05/2025 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-388-2024"
+  },
+  {
+   "fecha": "2025-06-05",
+   "texto": "05/06/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-06-09",
+   "texto": "09/06/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-06-16",
+   "texto": "16/06/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-06-28",
+   "texto": "28/06/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-07-03",
+   "texto": "03/07/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-07-09",
+   "texto": "09/07/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-07-26",
+   "texto": "26/07/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-08-11",
+   "texto": "11/08/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-08-24",
+   "texto": "24/08/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-08-25",
+   "texto": "25/08/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-09-04",
+   "texto": "04/09/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-09-17",
+   "texto": "17/09/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-09-22",
+   "texto": "22/09/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-10-07",
+   "texto": "07/10/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-10-10",
+   "texto": "10/10/2025 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-568-2024"
+  },
+  {
+   "fecha": "2025-03-02",
+   "texto": "02/03/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-03-03",
+   "texto": "03/03/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-03-22",
+   "texto": "22/03/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-04-05",
+   "texto": "05/04/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-04-14",
+   "texto": "14/04/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-04-21",
+   "texto": "21/04/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-05-09",
+   "texto": "09/05/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-05-25",
+   "texto": "25/05/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-05-26",
+   "texto": "26/05/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-06-04",
+   "texto": "04/06/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-06-24",
+   "texto": "24/06/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-07-09",
+   "texto": "09/07/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-07-15",
+   "texto": "15/07/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-07-29",
+   "texto": "29/07/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-08-12",
+   "texto": "12/08/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-629-2024"
+  },
+  {
+   "fecha": "2025-07-26",
+   "texto": "26/07/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-812-2024"
+  },
+  {
+   "fecha": "2025-08-15",
+   "texto": "15/08/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-812-2024"
+  },
+  {
+   "fecha": "2025-08-16",
+   "texto": "16/08/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-812-2024"
+  },
+  {
+   "fecha": "2025-08-17",
+   "texto": "17/08/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-812-2024"
+  },
+  {
+   "fecha": "2025-02-01",
+   "texto": "01/02/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-02-17",
+   "texto": "17/02/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-03-06",
+   "texto": "06/03/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-03-19",
+   "texto": "19/03/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-03-28",
+   "texto": "28/03/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-04-12",
+   "texto": "12/04/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-04-26",
+   "texto": "26/04/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-05-03",
+   "texto": "03/05/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-05-07",
+   "texto": "07/05/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-05-22",
+   "texto": "22/05/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-06-11",
+   "texto": "11/06/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-06-21",
+   "texto": "21/06/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-06-28",
+   "texto": "28/06/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-07-13",
+   "texto": "13/07/2025 se archivó el expediente con el acta de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-915-2024"
+  },
+  {
+   "fecha": "2025-06-27",
+   "texto": "27/06/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-07-16",
+   "texto": "16/07/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-07-28",
+   "texto": "28/07/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-07-29",
+   "texto": "29/07/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-08-03",
+   "texto": "03/08/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-08-19",
+   "texto": "19/08/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-08-30",
+   "texto": "30/08/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-09-15",
+   "texto": "15/09/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-09-19",
+   "texto": "19/09/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-09-29",
+   "texto": "29/09/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-10-10",
+   "texto": "10/10/2025 el documento se remitió para firmas.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-10-12",
+   "texto": "12/10/2025 se verificó el estado de las pólizas del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-10-23",
+   "texto": "23/10/2025 se publicó el acta en la plataforma de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": null,
+   "texto": "Pendiente confirmar la fecha de la última comunicación con el contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-916-2024"
+  },
+  {
+   "fecha": "2025-02-02",
+   "texto": "02/02/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1255-2024"
+  },
+  {
+   "fecha": "2025-02-06",
+   "texto": "06/02/2025 se solicitó al área de tesorería el estado de pagos del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1255-2024"
+  },
+  {
+   "fecha": "2025-02-13",
+   "texto": "13/02/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1255-2024"
+  },
+  {
+   "fecha": "2025-02-25",
+   "texto": "25/02/2025 se envió el formato de cierre a revisión del abogado.",
+   "origen": "observacion",
+   "contrato": "BOG-1255-2024"
+  },
+  {
+   "fecha": "2025-03-06",
+   "texto": "06/03/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1255-2024"
+  },
+  {
+   "fecha": "2025-03-21",
+   "texto": "21/03/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1255-2024"
+  },
+  {
+   "fecha": "2025-04-10",
+   "texto": "10/04/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1255-2024"
+  },
+  {
+   "fecha": "2025-04-11",
+   "texto": "11/04/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1255-2024"
+  },
+  {
+   "fecha": "2025-04-15",
+   "texto": "15/04/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1255-2024"
+  },
+  {
+   "fecha": "2025-02-04",
+   "texto": "04/02/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-02-22",
+   "texto": "22/02/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-03-13",
+   "texto": "13/03/2025 el abogado devolvió el formato con observaciones menores.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-03-16",
+   "texto": "16/03/2025 se radicó el formato de cierre al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-04-01",
+   "texto": "01/04/2025 contratación devolvió el formato para ajustes.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-04-09",
+   "texto": "09/04/2025 se realizaron los ajustes solicitados por contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-04-28",
+   "texto": "28/04/2025 se programó mesa de trabajo para subsanar observaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-05-02",
+   "texto": "02/05/2025 se radicó nuevamente el formato con las subsanaciones.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-05-12",
+   "texto": "12/05/2025 contratación aprobó el formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-05-27",
+   "texto": "27/05/2025 se recibió la firma del contratista.",
+   "origen": "observacion",
+   "contrato": "BOG-1329-2024"
+  },
+  {
+   "fecha": "2025-01-24",
+   "texto": "24/01/2025 se recibió del supervisor la información pendiente del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1768-2024"
+  },
+  {
+   "fecha": "2025-01-25",
+   "texto": "25/01/2025 se solicitó información del contrato al área de contratación.",
+   "origen": "observacion",
+   "contrato": "BOG-1768-2024"
+  },
+  {
+   "fecha": "2025-02-01",
+   "texto": "01/02/2025 se ajustó el balance financiero del formato de cierre.",
+   "origen": "observacion",
+   "contrato": "BOG-1768-2024"
+  },
+  {
+   "fecha": "2025-02-13",
+   "texto": "13/02/2025 se proyectó el formato de cierre del contrato.",
+   "origen": "observacion",
+   "contrato": "BOG-1768-2024"
+  }
+ ],
+ "contratos": [
+  {
+   "id": "BOG-732-2016",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-732-2016",
+   "contratista": "HERNÁN OSPINA ARANGO",
+   "dependencias": [
+    "direccion-de-registro-y-control"
+   ],
+   "plazo_cierre": "2028-04-24",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 24/04/2028",
+   "perdida_competencia": "2028-04-23"
+  },
+  {
+   "id": "BOG-1748-2016",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-1748-2016",
+   "contratista": "SOLUCIONES TECNOLÓGICAS PROMETEO S.A.",
+   "dependencias": [
+    "escuela-de-alto-gobierno"
+   ],
+   "plazo_cierre": "2027-02-16",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 16/02/2027",
+   "perdida_competencia": "2027-02-15"
+  },
+  {
+   "id": "BOG-1775-2018",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-1775-2018",
+   "contratista": "SUMINISTROS TRÉBOL SAS",
+   "dependencias": [
+    "subdireccion-nacional-de-servicios-academicos"
+   ],
+   "plazo_cierre": "2027-09-28",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 28/09/2027",
+   "perdida_competencia": "2027-09-27"
+  },
+  {
+   "id": "BOG-1473-2019",
+   "secop": "",
+   "valor": 45925971.0,
+   "numero": "BOG-1473-2019",
+   "contratista": "SUMINISTROS CÓNDOR LTDA",
+   "dependencias": [
+    "direccion-de-entornos-y-servicios-virtuales"
+   ],
+   "plazo_cierre": "2024-05-06",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 06/05/2024",
+   "perdida_competencia": "2024-05-05"
+  },
+  {
+   "id": "BOG-326-2020",
+   "secop": "",
+   "valor": 10455961.36,
+   "numero": "BOG-326-2020",
+   "contratista": "ANDREA DUQUE FONSECA",
+   "dependencias": [
+    "decanatura-de-posgrados"
+   ],
+   "plazo_cierre": "2023-10-16",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 16/10/2023",
+   "perdida_competencia": "2023-10-15"
+  },
+  {
+   "id": "BOG-343-2020",
+   "secop": "",
+   "valor": 21270826.0,
+   "numero": "BOG-343-2020",
+   "contratista": "SOLUCIONES TECNOLÓGICAS SAMÁN LTDA",
+   "dependencias": [
+    "grupo-de-almacen-e-inventarios"
+   ],
+   "plazo_cierre": "2027-01-16",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 16/01/2027",
+   "perdida_competencia": "2027-01-15"
+  },
+  {
+   "id": "BOG-698-2020",
+   "secop": "",
+   "valor": 53403662.0,
+   "numero": "BOG-698-2020",
+   "contratista": "SUMINISTROS TRÉBOL SAS",
+   "dependencias": [
+    "direccion-de-entornos-y-servicios-virtuales"
+   ],
+   "plazo_cierre": "2024-03-29",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 29/03/2024",
+   "perdida_competencia": "2024-03-28"
+  },
+  {
+   "id": "BOG-338-2021",
+   "secop": "",
+   "valor": 1431029708.26,
+   "numero": "BOG-338-2021",
+   "contratista": "SUMINISTROS ORIÓN SAS",
+   "dependencias": [
+    "direccion-de-atencion-al-ciudadano"
+   ],
+   "plazo_cierre": "2027-06-05",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 05/06/2027",
+   "perdida_competencia": "2027-06-04"
+  },
+  {
+   "id": "BOG-530-2021",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-530-2021",
+   "contratista": "INTERVENTORÍAS PROMETEO S.A.",
+   "dependencias": [
+    "grupo-de-administracion-documental-y-gestion-de-la-informacion",
+    "escuela-de-alto-gobierno"
+   ],
+   "plazo_cierre": "2027-01-22",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 22/01/2027",
+   "perdida_competencia": "2027-01-21"
+  },
+  {
+   "id": "BOG-1044-2021",
+   "secop": "",
+   "valor": 100896900.91,
+   "numero": "BOG-1044-2021",
+   "contratista": "SERGIO QUINTERO TOBÓN",
+   "dependencias": [],
+   "plazo_cierre": null,
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "Por definir con contratación",
+   "perdida_competencia": null
+  },
+  {
+   "id": "BOG-1239-2021",
+   "secop": "",
+   "valor": 24288602.0,
+   "numero": "BOG-1239-2021",
+   "contratista": "CONSULTORES ANDINA S.A.",
+   "dependencias": [
+    "direccion-de-registro-y-control"
+   ],
+   "plazo_cierre": "2027-12-04",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 04/12/2027",
+   "perdida_competencia": "2027-12-03"
+  },
+  {
+   "id": "BOG-1374-2021",
+   "secop": "",
+   "valor": 343400647.0,
+   "numero": "BOG-1374-2021",
+   "contratista": "DIANA FONSECA BELTRÁN",
+   "dependencias": [
+    "grupo-de-publicaciones",
+    "grupo-de-infraestructura-y-mantenimiento"
+   ],
+   "plazo_cierre": "2027-01-22",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 22/01/2027",
+   "perdida_competencia": "2027-01-21"
+  },
+  {
+   "id": "BOG-1555-2021",
+   "secop": "",
+   "valor": 161936809.0,
+   "numero": "BOG-1555-2021",
+   "contratista": "SERVICIOS INTEGRALES PROMETEO S.A.",
+   "dependencias": [
+    "grupo-de-administracion-documental-y-gestion-de-la-informacion"
+   ],
+   "plazo_cierre": "2026-01-18",
+   "tiene_tarjeta": false,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 18/01/2026",
+   "perdida_competencia": "2026-01-17"
+  },
+  {
+   "id": "BOG-105-2022",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-105-2022",
+   "contratista": "INTERVENTORÍAS SAMÁN S.A.S.",
+   "dependencias": [
+    "oficina-de-control-interno"
+   ],
+   "plazo_cierre": "2024-10-09",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 09/10/2024",
+   "perdida_competencia": "2024-10-08"
+  },
+  {
+   "id": "BOG-283-2022",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-283-2022",
+   "contratista": "HERNÁN ESCOBAR ARANGO",
+   "dependencias": [
+    "grupo-de-administracion-documental-y-gestion-de-la-informacion"
+   ],
+   "plazo_cierre": "2028-07-25",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 25/07/2028",
+   "perdida_competencia": "2028-07-24"
+  },
+  {
+   "id": "BOG-300-2022",
+   "secop": "",
+   "valor": 192185937.0,
+   "numero": "BOG-300-2022",
+   "contratista": "CONSTRUCCIONES TRÉBOL LTDA",
+   "dependencias": [
+    "direccion-de-entornos-y-servicios-virtuales"
+   ],
+   "plazo_cierre": "2028-03-18",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 18/03/2028",
+   "perdida_competencia": "2028-03-17"
+  },
+  {
+   "id": "BOG-349-2022",
+   "secop": "",
+   "valor": 1211235002.0,
+   "numero": "BOG-349-2022",
+   "contratista": "ASESORÍAS ORIÓN SAS",
+   "dependencias": [
+    "direccion-de-capacitacion"
+   ],
+   "plazo_cierre": "2027-03-09",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 09/03/2027",
+   "perdida_competencia": "2027-03-08"
+  },
+  {
+   "id": "BOG-391-2022",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-391-2022",
+   "contratista": "MANTENIMIENTO ORIÓN S.A.S.",
+   "dependencias": [
+    "grupo-salarial-y-prestacional"
+   ],
+   "plazo_cierre": null,
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "Por definir con contratación",
+   "perdida_competencia": null
+  },
+  {
+   "id": "BOG-1081-2022",
+   "secop": "",
+   "valor": 63215213.33,
+   "numero": "BOG-1081-2022",
+   "contratista": "DIANA ARANGO URIBE",
+   "dependencias": [
+    "direccion-de-capacitacion"
+   ],
+   "plazo_cierre": "2027-02-21",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 21/02/2027",
+   "perdida_competencia": "2027-02-20"
+  },
+  {
+   "id": "BOG-1235-2022",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-1235-2022",
+   "contratista": "INTERVENTORÍAS NORTEC SAS",
+   "dependencias": [
+    "equipo-de-comunicaciones"
+   ],
+   "plazo_cierre": "2028-05-09",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 09/05/2028",
+   "perdida_competencia": "2028-05-08"
+  },
+  {
+   "id": "BOG-1272-2022",
+   "secop": "",
+   "valor": 2243675755.1,
+   "numero": "BOG-1272-2022",
+   "contratista": "SERVICIOS INTEGRALES SIERRA AZUL SAS",
+   "dependencias": [
+    "direccion-de-contratacion"
+   ],
+   "plazo_cierre": "2028-07-19",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 19/07/2028",
+   "perdida_competencia": "2028-07-18"
+  },
+  {
+   "id": "BOG-1301-2022",
+   "secop": "",
+   "valor": 7338771.0,
+   "numero": "BOG-1301-2022",
+   "contratista": "MAURICIO QUINTERO CASTAÑO",
+   "dependencias": [
+    "decanatura-de-pregrados"
+   ],
+   "plazo_cierre": "2027-08-04",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 04/08/2027",
+   "perdida_competencia": "2027-08-03"
+  },
+  {
+   "id": "BOG-1543-2022",
+   "secop": "",
+   "valor": 376814885.0,
+   "numero": "BOG-1543-2022",
+   "contratista": "SUMINISTROS PROMETEO S.A.",
+   "dependencias": [
+    "grupo-de-evaluacion-academica"
+   ],
+   "plazo_cierre": "2027-04-03",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 03/04/2027",
+   "perdida_competencia": "2027-04-02"
+  },
+  {
+   "id": "BOG-1627-2022",
+   "secop": "",
+   "valor": 334347882.0,
+   "numero": "BOG-1627-2022",
+   "contratista": "SOLUCIONES TECNOLÓGICAS TRÉBOL S.A.",
+   "dependencias": [
+    "oficina-juridica"
+   ],
+   "plazo_cierre": "2024-05-13",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 13/05/2024",
+   "perdida_competencia": "2024-05-12"
+  },
+  {
+   "id": "BOG-1932-2022",
+   "secop": "",
+   "valor": 7027058.04,
+   "numero": "BOG-1932-2022",
+   "contratista": "SERGIO VARGAS URIBE",
+   "dependencias": [
+    "direccion-de-registro-y-control"
+   ],
+   "plazo_cierre": "2028-09-25",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 25/09/2028",
+   "perdida_competencia": "2028-09-24"
+  },
+  {
+   "id": "BOG-256-2023",
+   "secop": "",
+   "valor": 65160468.0,
+   "numero": "BOG-256-2023",
+   "contratista": "INGENIERÍA ALTOS DEL RÍO S.A.",
+   "dependencias": [
+    "grupo-de-infraestructura-y-mantenimiento"
+   ],
+   "plazo_cierre": "2028-09-22",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 22/09/2028",
+   "perdida_competencia": "2028-09-21"
+  },
+  {
+   "id": "BOG-559-2023",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-559-2023",
+   "contratista": "INGENIERÍA SIERRA AZUL SAS",
+   "dependencias": [
+    "oficina-de-planeacion"
+   ],
+   "plazo_cierre": "2025-09-10",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 10/09/2025",
+   "perdida_competencia": "2025-09-09"
+  },
+  {
+   "id": "BOG-830-2023",
+   "secop": "",
+   "valor": 1699332252.49,
+   "numero": "BOG-830-2023",
+   "contratista": "SOLUCIONES TECNOLÓGICAS ALTOS DEL RÍO S.A.S.",
+   "dependencias": [
+    "grupo-de-evaluacion-academica"
+   ],
+   "plazo_cierre": "2026-12-25",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 25/12/2026",
+   "perdida_competencia": "2026-12-24"
+  },
+  {
+   "id": "BOG-1035-2023",
+   "secop": "",
+   "valor": 1102903508.0,
+   "numero": "BOG-1035-2023",
+   "contratista": "INGENIERÍA ORIÓN SAS",
+   "dependencias": [
+    "grupo-de-publicaciones"
+   ],
+   "plazo_cierre": "2027-06-13",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 13/06/2027",
+   "perdida_competencia": "2027-06-12"
+  },
+  {
+   "id": "BOG-1104-2023",
+   "secop": "",
+   "valor": 768247903.0,
+   "numero": "BOG-1104-2023",
+   "contratista": "INGENIERÍA PROMETEO S.A.",
+   "dependencias": [
+    "direccion-de-procesos-de-seleccion"
+   ],
+   "plazo_cierre": "2025-03-19",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 19/03/2025",
+   "perdida_competencia": "2025-03-18"
+  },
+  {
+   "id": "BOG-1105-2023",
+   "secop": "",
+   "valor": 259263488.89,
+   "numero": "BOG-1105-2023",
+   "contratista": "NATALIA ARANGO BELTRÁN",
+   "dependencias": [
+    "direccion-de-entornos-y-servicios-virtuales"
+   ],
+   "plazo_cierre": "2027-03-30",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 30/03/2027",
+   "perdida_competencia": "2027-03-29"
+  },
+  {
+   "id": "BOG-1148-2023",
+   "secop": "",
+   "valor": 114699731.0,
+   "numero": "BOG-1148-2023",
+   "contratista": "SERVICIOS INTEGRALES ANDINA LTDA",
+   "dependencias": [
+    "subdireccion-nacional-de-proyeccion-institucional"
+   ],
+   "plazo_cierre": "2027-05-01",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 01/05/2027",
+   "perdida_competencia": "2027-04-30"
+  },
+  {
+   "id": "BOG-1541-2023",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-1541-2023",
+   "contratista": "INGENIERÍA ATLAS LTDA",
+   "dependencias": [
+    "equipo-de-comunicaciones"
+   ],
+   "plazo_cierre": null,
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "",
+   "perdida_competencia": null
+  },
+  {
+   "id": "BOG-1596-2023",
+   "secop": "",
+   "valor": 41704865.71,
+   "numero": "BOG-1596-2023",
+   "contratista": "INGENIERÍA ORIÓN S.A.",
+   "dependencias": [
+    "oficina-de-tecnologias-de-la-informacion-y-las-comunicaciones-otic"
+   ],
+   "plazo_cierre": "2027-07-09",
+   "tiene_tarjeta": false,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 09/07/2027",
+   "perdida_competencia": "2027-07-08"
+  },
+  {
+   "id": "BOG-1743-2023",
+   "secop": "",
+   "valor": 921611822.33,
+   "numero": "BOG-1743-2023",
+   "contratista": "CONSTRUCCIONES CÓNDOR S.A.",
+   "dependencias": [
+    "subdireccion-nacional-de-gestion-corporativa"
+   ],
+   "plazo_cierre": "2027-02-07",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 07/02/2027",
+   "perdida_competencia": "2027-02-06"
+  },
+  {
+   "id": "BOG-310-2024",
+   "secop": "",
+   "valor": 370690543.83,
+   "numero": "BOG-310-2024",
+   "contratista": "DIANA URIBE HERRERA",
+   "dependencias": [
+    "oficina-de-internacionalizacion"
+   ],
+   "plazo_cierre": null,
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "Por definir con contratación",
+   "perdida_competencia": null
+  },
+  {
+   "id": "BOG-388-2024",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-388-2024",
+   "contratista": "MANTENIMIENTO ANDINA SAS",
+   "dependencias": [
+    "grupo-de-seguridad-y-salud-en-el-trabajo"
+   ],
+   "plazo_cierre": "2027-02-24",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 24/02/2027",
+   "perdida_competencia": "2027-02-23"
+  },
+  {
+   "id": "BOG-568-2024",
+   "secop": "",
+   "valor": 13259451.89,
+   "numero": "BOG-568-2024",
+   "contratista": "INGENIERÍA NORTEC S.A.S.",
+   "dependencias": [
+    "direccion-financiera"
+   ],
+   "plazo_cierre": "2025-07-01",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 01/07/2025",
+   "perdida_competencia": "2025-06-30"
+  },
+  {
+   "id": "BOG-629-2024",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-629-2024",
+   "contratista": "MANTENIMIENTO CÓNDOR S.A.",
+   "dependencias": [
+    "direccion-de-fortalecimiento-y-apoyo-a-la-gestion-estatal",
+    "direccion-de-entornos-y-servicios-virtuales"
+   ],
+   "plazo_cierre": "2028-08-05",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 05/08/2028",
+   "perdida_competencia": "2028-08-04"
+  },
+  {
+   "id": "BOG-812-2024",
+   "secop": "",
+   "valor": 32773814.38,
+   "numero": "BOG-812-2024",
+   "contratista": "SOLUCIONES TECNOLÓGICAS SIERRA AZUL SAS",
+   "dependencias": [
+    "grupo-de-bienestar-social-y-formacion"
+   ],
+   "plazo_cierre": "2027-01-31",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 31/01/2027",
+   "perdida_competencia": "2027-01-30"
+  },
+  {
+   "id": "BOG-915-2024",
+   "secop": "",
+   "valor": 0.0,
+   "numero": "BOG-915-2024",
+   "contratista": "LILIANA URIBE ESCOBAR",
+   "dependencias": [
+    "direccion-nacional"
+   ],
+   "plazo_cierre": "2028-05-13",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 13/05/2028",
+   "perdida_competencia": "2028-05-12"
+  },
+  {
+   "id": "BOG-916-2024",
+   "secop": "",
+   "valor": 19250113.96,
+   "numero": "BOG-916-2024",
+   "contratista": "CONSULTORES ALTOS DEL RÍO SAS",
+   "dependencias": [
+    "grupo-de-bibliotecas-y-cdim"
+   ],
+   "plazo_cierre": "2028-06-14",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir del 14/06/2028",
+   "perdida_competencia": "2028-06-13"
+  },
+  {
+   "id": "BOG-1255-2024",
+   "secop": "",
+   "valor": 176322589.0,
+   "numero": "BOG-1255-2024",
+   "contratista": "SUMINISTROS CÓNDOR SAS",
+   "dependencias": [
+    "grupo-de-administracion-de-personal-y-carrera-administrativa"
+   ],
+   "plazo_cierre": null,
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "Por definir con contratación",
+   "perdida_competencia": null
+  },
+  {
+   "id": "BOG-1329-2024",
+   "secop": "",
+   "valor": 1701291920.66,
+   "numero": "BOG-1329-2024",
+   "contratista": "CONSTRUCCIONES SIERRA AZUL SAS",
+   "dependencias": [
+    "subdireccion-nacional-academica",
+    "oficina-de-control-interno"
+   ],
+   "plazo_cierre": "2028-01-09",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 09/01/2028",
+   "perdida_competencia": "2028-01-08"
+  },
+  {
+   "id": "BOG-1768-2024",
+   "secop": "",
+   "valor": 128592901.69,
+   "numero": "BOG-1768-2024",
+   "contratista": "ASESORÍAS ANDINA S.A.",
+   "dependencias": [
+    "direccion-de-talento-humano"
+   ],
+   "plazo_cierre": "2025-07-18",
+   "tiene_tarjeta": true,
+   "origen_registro": "excel",
+   "plazo_cierre_texto": "A partir de 18/07/2025",
+   "perdida_competencia": "2025-07-17"
+  }
+ ]
+}

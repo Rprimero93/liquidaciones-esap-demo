@@ -1,0 +1,153 @@
+/**
+ * Campo de texto — hoja de estilos de campo (Fase 23). Sin JS ni Shadow DOM:
+ * estiliza <input> y <textarea> NATIVOS que llevan la clase .ds-field, así
+ * siguen funcionando tal cual con <form>, validación nativa y autocompletar.
+ * Sin la clase, ningún <input> del consumidor cambia.
+ *
+ * Mismos tokens y respaldos que el disparador de <ds-dropdown> y
+ * <ds-datepicker> (fondo, borde, radio, hover de la Fase 22, foco con halo de
+ * la Fase 17), para que los tres campos se vean y midan igual en los 3 estilos.
+ * Los --field-* solo los define minimalista-corporativo; en glassmorphism y
+ * neumorfismo rigen los respaldos (mismo patrón que los componentes).
+ *
+ * Uso: <input class="ds-field" type="text"> — tipos de texto: text, email,
+ * number, tel, search, password, url — y <textarea class="ds-field">.
+ * Requiere los 3 tokens base + un estilo activo (como todo componente).
+ */
+.ds-field {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding-inline: var(--spacing-inline-md, 1rem);
+  padding-block: var(--spacing-inline-sm, .5rem);
+  min-height: var(--field-min-height, var(--target-size-min, 24px));
+  font: inherit;
+  font-size: var(--font-size-md, 1rem);
+  color: var(--color-text, inherit);
+  background: var(--field-bg, var(--color-surface-alt, transparent));
+  border: var(--field-border-width, 1px) solid var(--color-border, currentColor);
+  border-radius: var(--field-radius, var(--radius-sm, 4px));
+  backdrop-filter: blur(var(--surface-blur, 0));
+  -webkit-backdrop-filter: blur(var(--surface-blur, 0));
+  transition:
+    background var(--motion-duration-fast, .15s) var(--motion-easing-standard, ease),
+    border-color var(--motion-duration-fast, .15s) var(--motion-easing-standard, ease),
+    box-shadow var(--motion-duration-fast, .15s) var(--motion-easing-standard, ease);
+}
+
+textarea.ds-field {
+  resize: vertical;
+}
+
+.ds-field::placeholder {
+  color: var(--field-placeholder, var(--color-text-muted, inherit));
+  opacity: 1; /* Firefox atenúa el placeholder por defecto */
+}
+
+/* Hover (Fase 22): borde de acento + relleno; sin los tokens, el aspecto de reposo */
+.ds-field:hover:not(:disabled) {
+  border-color: var(--field-border-hover, var(--color-border, currentColor));
+  background: var(--field-bg-hover, var(--field-bg, var(--color-surface-alt, transparent)));
+}
+
+/* Foco: misma especificidad que el hover y declarado después, para ganarle (Fase 22).
+   Con los tokens de campo, borde de acento + halo; sin ellos, contorno de 2 px. */
+.ds-field:focus-visible:not(:disabled) {
+  outline: var(--field-focus-outline, var(--focus-offset-sm, 2px) solid var(--color-focus, currentColor));
+  outline-offset: var(--focus-offset-sm, 2px);
+  border-color: var(--field-border-focus, var(--color-border, currentColor));
+  box-shadow: var(--field-focus-halo, none);
+  background: var(--field-bg, var(--color-surface-alt, transparent));
+}
+
+.ds-field:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+/* Fase 26 — Estado de error: validación nativa (:user-invalid) o decidido por la app
+   (aria-invalid="true"). :is() + :not(:disabled) le da la misma especificidad que hover y
+   foco, y va después: el error se mantiene con el cursor encima y con foco. Sin los tokens
+   (glassmorphism, neumorfismo), borde #ff8080 como en Dropdown y Datepicker. */
+.ds-field:is(:user-invalid, [aria-invalid="true"]):not(:disabled) {
+  border-color: var(--field-error-border, #ff8080);
+  background: var(--field-error-bg, var(--field-bg, var(--color-surface-alt, transparent)));
+}
+.ds-field:is(:user-invalid, [aria-invalid="true"]):focus-visible:not(:disabled) {
+  box-shadow: var(--field-error-halo, var(--field-focus-halo, none));
+}
+.ds-field:is(:user-invalid, [aria-invalid="true"])::placeholder {
+  color: var(--field-error-placeholder, var(--field-placeholder, var(--color-text-muted, inherit)));
+}
+
+/* Fase 26 — Mensaje de error debajo de un campo (de texto, Dropdown o Datepicker). Lo escribe
+   el consumidor y lo enlaza con aria-describedby desde el campo:
+     <input class="ds-field" aria-describedby="err-nombre" required>
+     <p class="ds-field-error" id="err-nombre">Escriba el nombre.</p>
+   Vacío no ocupa lugar. El ícono de alerta acompaña al texto para que el error no dependa
+   solo del color (WCAG 1.4.1); se dibuja con una máscara en el color del texto. */
+.ds-field-error {
+  /* Ícono de alerta (círculo con signo de exclamación), trazo de 2 px como los íconos del Core.
+     Definido aquí y no en :root, para que field.css no toque nada fuera de sus clases. */
+  --field-error-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7.5v5.5M12 16.5v.01'/%3E%3C/svg%3E");
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1, .25rem);
+  margin: var(--space-1, .25rem) 0 0;
+  font-size: var(--font-size-sm, .875rem);
+  color: var(--field-error-text, var(--color-text, inherit));
+}
+.ds-field-error:empty {
+  display: none;
+}
+.ds-field-error::before {
+  content: '';
+  flex-shrink: 0;
+  width: 1em;
+  height: 1em;
+  margin-top: .15em;
+  background: currentColor;
+  -webkit-mask: var(--field-error-icon) center / contain no-repeat;
+  mask: var(--field-error-icon) center / contain no-repeat;
+}
+/* Flechas del <input type="number">: se dejan nativas (accesibles con mouse);
+   solo se evita que agranden el campo. */
+.ds-field[type="number"]::-webkit-inner-spin-button {
+  height: 1.5em;
+}
+
+/* Fase 38 (D3) — Casilla: <label class="ds-check"><input type="checkbox"> Texto</label>.
+   Casilla nativa (teclado, formulario y lector de pantalla sin JS) con el color del botón
+   principal al marcarla; la etiqueta entera es el área de clic (≥ 24 px de alto). */
+.ds-check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2, .5rem);
+  min-height: var(--target-size-min, 24px);
+  font-size: var(--font-size-sm, .875rem);
+  color: var(--color-text, inherit);
+  cursor: pointer;
+}
+.ds-check > input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin: 0;
+  accent-color: var(--check-accent, var(--button-primary-bg, var(--color-accent, auto)));
+  cursor: inherit;
+}
+.ds-check > input[type="checkbox"]:focus-visible {
+  outline: var(--focus-offset-sm, 2px) solid var(--color-focus, currentColor);
+  outline-offset: var(--focus-offset-sm, 2px);
+}
+.ds-check > input[type="checkbox"]:is(:user-invalid, [aria-invalid="true"]) {
+  outline: 2px solid var(--field-error-border, #ff8080);
+  outline-offset: var(--focus-offset-sm, 2px);
+}
+.ds-check:has(> input:disabled) {
+  opacity: .5;
+  cursor: not-allowed;
+}

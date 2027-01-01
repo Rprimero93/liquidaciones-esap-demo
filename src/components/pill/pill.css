@@ -1,0 +1,64 @@
+/**
+ * Píldora de estado — hoja de estilos (Fase 31). Sin JS ni Shadow DOM, como
+ * field.css: estiliza un <span class="ds-pill" data-status="..."> del
+ * consumidor. Llevada al Core desde la píldora de pérdida de competencia de
+ * Liquidaciones_ESAP_v2 (Fase 6); el TEXTO («Vencido», «Vence en N días»…)
+ * es lógica del consumidor, no del Core: la historia «Píldora» lo muestra
+ * solo de ejemplo.
+ *
+ * Estados (data-status): ok | warn | danger | none | info. Los colores salen
+ * de --color-status-<estado>-text / -bg del estilo (≥ 4.5:1 en los 3 estilos;
+ * corporativo y neumorfismo ≥ 7:1). Sin data-status: neutra.
+ *
+ * Accesibilidad: el color no basta solo. Lleve un ícono decorativo
+ * (.ds-pill-icon, aria-hidden="true") y, si el texto visible no dice a qué se
+ * refiere, un prefijo oculto con .ds-visually-hidden (ej. «Pérdida de
+ * competencia: »).
+ *
+ * Uso:
+ *   <span class="ds-pill" data-status="warn">
+ *     <svg class="ds-pill-icon" aria-hidden="true">…</svg>
+ *     <span class="ds-visually-hidden">Pérdida de competencia: </span>Vence en 12 días
+ *   </span>
+ */
+.ds-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1, .25rem);
+  box-sizing: border-box;
+  padding-block: var(--pill-padding-block, .125rem);
+  padding-inline: var(--pill-padding-inline, var(--space-2, .5rem));
+  border-radius: var(--radius-full, 9999px);
+  font-family: var(--font-family-base, inherit);
+  font-size: var(--font-size-sm, .875rem);
+  font-weight: var(--font-weight-bold, 600);
+  line-height: 1.5;
+  white-space: nowrap;
+  background: var(--color-surface-alt, transparent);
+  color: var(--color-text, inherit);
+}
+.ds-pill[data-status="ok"]     { background: var(--color-status-ok-bg, var(--color-surface-alt));     color: var(--color-status-ok-text, var(--color-text)); }
+.ds-pill[data-status="warn"]   { background: var(--color-status-warn-bg, var(--color-surface-alt));   color: var(--color-status-warn-text, var(--color-text)); }
+.ds-pill[data-status="danger"] { background: var(--color-status-danger-bg, var(--color-surface-alt)); color: var(--color-status-danger-text, var(--color-text)); }
+.ds-pill[data-status="none"]   { background: var(--color-status-none-bg, var(--color-surface-alt));   color: var(--color-status-none-text, var(--color-text)); }
+.ds-pill[data-status="info"]   { background: var(--color-status-info-bg, var(--color-surface-alt));   color: var(--color-status-info-text, var(--color-text)); }
+
+/* Ícono decorativo en el color del texto de la píldora */
+.ds-pill-icon {
+  flex-shrink: 0;
+  width: 1em;
+  height: 1em;
+}
+
+/* Texto solo para lectores de pantalla (patrón estándar de ocultamiento visual) */
+.ds-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}

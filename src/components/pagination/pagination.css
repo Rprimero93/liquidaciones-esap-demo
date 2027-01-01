@@ -1,0 +1,66 @@
+/**
+ * Paginación — hoja de estilos (Fase 22 de Liquidaciones_ESAP_v2; candidata al Core).
+ * La usa dsPagination() (pagination.js). Botones cuadrados de esquinas redondeadas con borde
+ * y la página actual con fondo suave, sin borde.
+ *
+ * Tokens opcionales (con respaldo): --pagination-bg, --pagination-border, --pagination-hover,
+ * --pagination-active-bg, --pagination-active-text.
+ *
+ * Angosto (contenedor de menos de 560 px): «‹ Página 2 de 30 ›» en lugar de los números.
+ */
+.ds-pagination {
+  container-type: inline-size;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3, .75rem);
+  font-family: var(--font-family-base, inherit);
+  font-size: var(--font-size-sm, .875rem);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text, inherit);
+}
+.ds-page-range { color: var(--color-text-muted, inherit); }
+.ds-page-controls { display: flex; align-items: center; gap: var(--space-2, .5rem); }
+.ds-page-list { display: flex; gap: var(--space-2, .5rem); margin: 0; padding: 0; list-style: none; }
+.ds-page-status { display: none; }
+
+/* 44 px: objetivo táctil */
+.ds-page,
+.ds-page-gap { box-sizing: border-box; min-width: 2.75rem; height: 2.75rem; }
+.ds-page-gap { display: grid; place-items: center; color: var(--color-text-muted, inherit); }
+.ds-page {
+  display: inline-grid;
+  place-items: center;
+  margin: 0;
+  padding: 0 var(--space-1, .25rem);
+  border: 1px solid var(--pagination-border, var(--color-border, currentColor));
+  border-radius: 12px;
+  background: var(--pagination-bg, transparent);
+  color: inherit;
+  font: inherit;
+  font-weight: var(--font-weight-bold, 600);
+  cursor: pointer;
+  transition: background-color var(--motion-duration-fast, .15s) var(--motion-easing-standard, ease);
+}
+.ds-page svg { width: 18px; height: 18px; }
+.ds-page[data-next] svg { transform: rotate(180deg); }
+.ds-page:hover:not(:disabled) { background: var(--pagination-hover, var(--color-surface-alt, transparent)); }
+.ds-page:focus-visible { outline: 2px solid var(--color-focus, currentColor); outline-offset: 2px; }
+.ds-page[aria-current="page"],
+.ds-page[aria-current="page"]:hover {
+  border-color: transparent;
+  background: var(--pagination-active-bg, var(--color-surface-alt, transparent));
+  color: var(--pagination-active-text, inherit);
+  cursor: default;
+}
+.ds-page:disabled { color: var(--color-text-muted, inherit); opacity: .45; cursor: not-allowed; }
+
+@container (max-width: 559px) {
+  .ds-page-range,
+  .ds-page-list { display: none; }
+  .ds-page-controls { flex: 1; justify-content: space-between; }
+  .ds-page-status { display: inline; }
+}
+/* Con colores forzados el fondo suave desaparece: la actual conserva un borde */
+@media (forced-colors: active) { .ds-page[aria-current="page"] { border: 2px solid Highlight; } }
+@media (prefers-reduced-motion: reduce) { .ds-page { transition: none; } }
